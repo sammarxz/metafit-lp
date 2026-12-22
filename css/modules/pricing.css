@@ -1,0 +1,30 @@
+/* Planos */
+.pricing .section-head .lead { max-width: 560px; font-size: 1.125rem; }
+.pricing__body { display: grid; gap: 16px; }
+.pricing__controls { display: flex; align-items: center; gap: 40px; padding: 24px; }
+.pricing__students { flex: 1; display: grid; grid-template-columns: 1fr auto; align-items: center; }
+.pricing__students label { font-size: .9375rem; font-weight: 500; line-height: 1.2; color: var(--c-ink-2); }
+.pricing__students output { font-size: 1.125rem; font-weight: 600; line-height: 1; letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+.pricing__students .range { grid-column: 1 / -1; }
+
+.pricing__plans { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; list-style: none; padding: 0; }
+.plan { --plan-2: var(--c-ink-2); --plan-line: var(--c-line); transition: background-color .35s; }
+.plan--elite { background: var(--c-brand-soft); }
+.plan.is-fit { --plan-2: var(--c-ink); --plan-line: rgb(24 24 27 / .2); background: var(--c-brand); }
+.plan__head { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; margin-bottom: 28px; }
+.plan h3 { font-size: 1.625rem; font-weight: 600; line-height: 1.15; letter-spacing: -.02em; white-space: nowrap; }
+.plan h3 small { display: block; margin-bottom: 4px; font-size: .875rem; font-weight: 500; line-height: 1.2; letter-spacing: 0; color: var(--plan-2); }
+.plan__badge { padding: 7px 12px; border-radius: var(--r-full); background: var(--c-ink); color: #fff; font: 600 .75rem/1 var(--f-text); white-space: nowrap; }
+.plan__badge[hidden] { display: none; }
+.plan__price { color: var(--plan-2); white-space: nowrap; }
+.plan__price b { margin-right: 4px; font-size: clamp(2.75rem, 1.6rem + 2.8vw, 3.5rem); font-weight: 500; line-height: 1; letter-spacing: -.05em; color: var(--c-ink); }
+.plan__note { min-height: 1.45em; margin: 8px 0 24px; font-size: .875rem; line-height: 1.45; color: var(--plan-2); }
+.plan__list { display: grid; gap: 12px; margin-top: 24px; padding: 20px 0 0; border-top: 1px solid var(--plan-line); list-style: none; font-size: .9375rem; line-height: 1.45; }
+.plan__list li { position: relative; padding-left: 32px; }
+.plan__list li::before { content: ""; position: absolute; left: 0; top: 0; width: 22px; height: 22px; border-radius: 50%; background: #fff url("../../assets/icons/check-laranja.svg") center / 14px no-repeat; }
+.plan.is-fit .plan__list li::before { background: var(--c-ink) url("../../assets/icons/check-branco.svg") center / 14px no-repeat; }
+.plan .button:focus-visible { outline-color: var(--c-ink); }
+.pricing__foot { font-size: .875rem; line-height: 1.4; text-align: center; color: var(--c-ink-2); text-wrap: balance; }
+@media (max-width: 1180px) { .plan__badge { white-space: normal; text-align: center; border-radius: 14px; max-width: 110px; line-height: 1.15; } }
+@media (max-width: 980px) { .pricing__plans { grid-template-columns: 1fr; } .plan__badge { white-space: nowrap; max-width: none; } }
+@media (max-width: 640px) { .pricing__controls { flex-direction: column; align-items: stretch; gap: 20px; } .plan { padding: 24px; } }

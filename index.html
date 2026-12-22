@@ -30,6 +30,7 @@
   <link rel="stylesheet" href="css/modules/trial.css">
   <link rel="stylesheet" href="css/modules/features.css">
   <link rel="stylesheet" href="css/modules/proof.css">
+  <link rel="stylesheet" href="css/modules/pricing.css">
   <link rel="stylesheet" href="css/modules/modal.css">
   <link rel="stylesheet" href="css/state/state.css">
 </head>
@@ -327,6 +328,54 @@
         <li><button class="video" type="button" data-video="Nome, perfil" data-poster="assets/img/depoimento-1.webp" data-src=""><img class="video__img" src="assets/img/depoimento-1.webp" alt="" width="380" height="480" loading="lazy" draggable="false"><span class="video__who"><b>Nome, perfil</b> · <small>personal online</small></span><span class="video__play"><img src="assets/icons/play.svg" alt="" width="22" height="22"></span><span class="video__quote">Dou conta de mais aluno?</span></button></li>
         <li><button class="video" type="button" data-video="Nome, perfil" data-poster="assets/img/depoimento-2.webp" data-src=""><img class="video__img" src="assets/img/depoimento-2.webp" alt="" width="380" height="480" loading="lazy" draggable="false"><span class="video__who"><b>Nome, perfil</b> · <small>personal online</small></span><span class="video__play"><img src="assets/icons/play.svg" alt="" width="22" height="22"></span><span class="video__quote">Dá para parar de cobrar mesmo?</span></button></li>
       </ul>
+    </section>
+
+    <section class="l-section pricing" id="planos" data-module="plan-picker" aria-labelledby="pricing-title">
+      <div class="l-container l-stack">
+        <header class="section-head" data-reveal="head">
+          <p class="pill">Planos</p>
+          <h2 class="title" data-split id="pricing-title">Quantos alunos você tem hoje?</h2>
+          <p class="lead">Teste 10 dias com tudo liberado, sem cartão. Depois fique com o plano do seu tamanho.</p>
+        </header>
+        <div class="pricing__body">
+          <div class="card pricing__controls" data-reveal="card">
+            <div class="pricing__students">
+              <label for="plan-students">Alunos ativos</label>
+              <output for="plan-students" data-plan-count>40</output>
+              <input class="range" id="plan-students" type="range" min="5" max="100" step="1" value="40" data-plan-students>
+            </div>
+            <fieldset class="toggle">
+              <legend class="u-visually-hidden">Forma de pagamento</legend>
+              <label><input class="u-visually-hidden" type="radio" name="cycle" value="year" checked><span>Anual</span></label>
+              <label><input class="u-visually-hidden" type="radio" name="cycle" value="month"><span>Mensal</span></label>
+            </fieldset>
+          </div>
+          <ul class="pricing__plans" role="list">
+            <li class="card plan" data-reveal="card" data-plan data-max="25" data-month="67" data-year="670">
+              <div class="plan__head"><h3><small>Até 25 alunos</small>Plano Starter</h3><p class="plan__badge" data-plan-badge hidden>Cabe nos seus 40 alunos</p></div>
+              <p class="plan__price"><b data-plan-price>R$ 55,83</b> por mês</p>
+              <p class="plan__note" data-plan-note>R$ 670 uma vez por ano. Você economiza R$ 134.</p>
+              <a class="button button--full" href="#planos" data-signup><span>Testar 10 dias grátis</span><span class="button__icon"><img src="assets/icons/seta.svg" alt="" width="16" height="16"></span></a>
+              <ul class="plan__list" role="list"><li>Cobrança e lembretes automáticos</li><li>Treino e dieta no app do aluno</li><li>Quadro com a etapa de cada aluno</li><li>Anamnese do seu jeito</li><li>App grátis para o aluno</li></ul>
+            </li>
+            <li class="card plan is-fit" data-reveal="card" data-plan data-max="50" data-month="97" data-year="970">
+              <div class="plan__head"><h3><small>Até 50 alunos</small>Plano Pro</h3><p class="plan__badge" data-plan-badge>Cabe nos seus 40 alunos</p></div>
+              <p class="plan__price"><b data-plan-price>R$ 80,83</b> por mês</p>
+              <p class="plan__note" data-plan-note>R$ 970 uma vez por ano. Você economiza R$ 194.</p>
+              <a class="button button--full" href="#planos" data-signup><span>Testar 10 dias grátis</span><span class="button__icon"><img src="assets/icons/seta.svg" alt="" width="16" height="16"></span></a>
+              <ul class="plan__list" role="list"><li>Tudo do Starter</li><li>Ranking de quem treina e quem esfriou</li><li>Formulários e feedbacks do seu jeito</li><li>Cupons de desconto e afiliados</li><li>Google Agenda e rastreio de links</li></ul>
+            </li>
+            <li class="card plan plan--elite" data-reveal="card" data-plan data-max="0" data-month="117" data-year="1170">
+              <div class="plan__head"><h3><small>Alunos sem limite</small>Plano Elite</h3><p class="plan__badge" data-plan-badge hidden>Cabe nos seus 40 alunos</p></div>
+              <p class="plan__price"><b data-plan-price>R$ 97,50</b> por mês</p>
+              <p class="plan__note" data-plan-note>R$ 1.170 uma vez por ano. Você economiza R$ 234.</p>
+              <a class="button button--full" href="#planos" data-signup><span>Testar 10 dias grátis</span><span class="button__icon"><img src="assets/icons/seta.svg" alt="" width="16" height="16"></span></a>
+              <ul class="plan__list" role="list"><li>Tudo do Pro</li><li>Mensagens automáticas no WhatsApp</li><li>Nutricionista parceiro e equipe na mesma conta</li><li>Mais de uma consultoria</li><li>Todas as aulas e suporte prioritário</li></ul>
+            </li>
+          </ul>
+        </div>
+        <p class="pricing__foot" data-reveal>Sem taxa por aluno, sem multa e sem fidelidade. Só há taxa por pagamento se você receber pelo MetaFit Pay.</p>
+      </div>
     </section>
 
   </main>
