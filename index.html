@@ -26,6 +26,7 @@
   <link rel="stylesheet" href="css/modules/rows.css">
   <link rel="stylesheet" href="css/modules/week.css">
   <link rel="stylesheet" href="css/modules/calculator.css">
+  <link rel="stylesheet" href="css/modules/whatsapp.css">
   <link rel="stylesheet" href="css/state/state.css">
 </head>
 <body>
@@ -160,6 +161,54 @@
             <p class="calc__count" aria-live="polite"><span data-calc="pain-count">3</span> de 5</p>
             <p class="calc__verdict" data-calc="verdict">Sua consultoria já está perdendo dinheiro. A MetaFit resolve os 5 itens.</p>
             <a class="button" href="#planos"><span>Quero parar de perder dinheiro</span><span class="button__icon"><img src="assets/icons/seta.svg" alt="" width="16" height="16"></span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="l-section wa" id="whatsapp" data-module="whatsapp-chat" aria-labelledby="wa-title">
+      <div class="l-container l-stack">
+        <header class="section-head" data-reveal="head">
+          <p class="pill">Integração com WhatsApp</p>
+          <h2 class="title" data-split id="wa-title">Seu WhatsApp trabalhando no automático.</h2>
+          <p class="lead">Parabéns, lembrete de formulário e aviso de progresso chegam no aluno sem você digitar nada.</p>
+        </header>
+        <div class="wa__stage" data-reveal>
+          <ul class="wa__triggers" role="list">
+            <li class="wa__trigger wa__trigger--1" data-step="1"><span class="wa__trigger-icon"><img src="assets/icons/presente.svg" alt="" width="18" height="18"></span><span><b>Parabéns</b><small>Automática · 08:00</small></span></li>
+            <li class="wa__trigger wa__trigger--2" data-step="2"><span class="wa__trigger-icon"><img src="assets/icons/formulario.svg" alt="" width="18" height="18"></span><span><b>Lembrete de formulário</b><small>Automática · 09:00</small></span></li>
+            <li class="wa__trigger wa__trigger--3" data-step="4"><span class="wa__trigger-icon"><img src="assets/icons/progresso.svg" alt="" width="18" height="18"></span><span><b>Aviso de progresso</b><small>Automática · 18:00</small></span></li>
+          </ul>
+          <div class="wa__links" aria-hidden="true">
+            <span class="wa__link wa__link--1" data-step="1"><img src="assets/icons/conector.svg" alt="" width="80" height="2"><img src="assets/icons/ponto.svg" alt="" width="8" height="8"></span><span class="wa__link wa__link--2" data-step="2"><img src="assets/icons/conector.svg" alt="" width="80" height="2"><img src="assets/icons/ponto.svg" alt="" width="8" height="8"></span><span class="wa__link wa__link--3" data-step="4"><img src="assets/icons/conector.svg" alt="" width="80" height="2"><img src="assets/icons/ponto.svg" alt="" width="8" height="8"></span>
+          </div>
+          <div class="wa__crop"><div class="wa__phone"><div class="wa__screen">
+            <div class="wa__top">
+              <div class="wa__status" aria-hidden="true"><span>9:41</span><i></i><img src="assets/icons/status.svg" alt="" width="62" height="12"></div>
+              <div class="wa__contact">
+                <img src="assets/icons/voltar.svg" alt="" width="11" height="20">
+                <span class="wa__avatar" aria-hidden="true">MP</span>
+                <p><b>Meu Personal</b><small data-chat="status">online</small></p>
+                <img src="assets/icons/video.svg" alt="" width="23" height="16"><img src="assets/icons/ligar.svg" alt="" width="18" height="18">
+              </div>
+            </div>
+            <ol class="wa__list" role="list">
+              <li class="wa__day">Hoje</li>
+              <li class="msg" data-step="1"><p class="msg__bubble">Feliz aniversário, Carol! Que esse ano venha com saúde e muitos recordes. Conta comigo.<time>08:00</time><img class="msg__tail" src="assets/icons/ponta-recebida.svg" alt="" width="14" height="14"></p></li>
+              <li class="msg" data-step="2"><p class="msg__bubble">Oi, Carol! Seu check-in da semana já está liberado no app. Leva dois minutos.<time>09:00</time><img class="msg__tail" src="assets/icons/ponta-recebida.svg" alt="" width="14" height="14"></p></li>
+              <li class="msg msg--sent" data-step="3"><p class="msg__bubble">Obrigada!! Já respondo 😊<time>09:12</time><img class="msg__read" src="assets/icons/lida.svg" alt="Lida" width="15" height="9"><img class="msg__tail" src="assets/icons/ponta-enviada.svg" alt="" width="14" height="14"></p></li>
+              <li class="msg" data-step="4"><p class="msg__bubble">Boa, Carol! Você fez 4 de 5 treinos esta semana. Falta um para fechar 100%.<time>18:00</time><img class="msg__tail" src="assets/icons/ponta-recebida.svg" alt="" width="14" height="14"></p></li>
+            </ol>
+          </div></div></div>
+          <div class="wa__panel">
+            <p class="tags"><span class="tag tag--ink">Elite</span><span class="tag tag--muted">Automação</span></p>
+            <p class="wa__panel-title">Mensagens automáticas</p>
+            <ul class="rows" role="list">
+              <li class="row"><span class="row__avatar">RS</span><span class="row__text"><b>Rafael</b><small>Parabéns pelo aniversário</small></span><span class="tag tag--ok">Enviada</span></li>
+              <li class="row"><span class="row__avatar">BA</span><span class="row__text"><b>Bruno</b><small>Lembrete do formulário</small></span><span class="tag tag--ok">Enviada</span></li>
+              <li class="row"><span class="row__avatar">AL</span><span class="row__text"><b>Ana</b><small>Aviso de renovação</small></span><span class="tag tag--ok">Enviada</span></li>
+              <li class="row"><span class="row__avatar">CM</span><span class="row__text"><b>Carol</b><small>Aviso de progresso</small></span><span class="tag tag--ok">Enviada</span></li>
+            </ul>
           </div>
         </div>
       </div>
