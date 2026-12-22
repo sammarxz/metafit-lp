@@ -25,6 +25,7 @@
   <link rel="stylesheet" href="css/modules/hero.css">
   <link rel="stylesheet" href="css/modules/rows.css">
   <link rel="stylesheet" href="css/modules/week.css">
+  <link rel="stylesheet" href="css/modules/calculator.css">
   <link rel="stylesheet" href="css/state/state.css">
 </head>
 <body>
@@ -112,6 +113,55 @@
           </li>
         </ul>
         <p class="week__closing" data-reveal="head" data-split>A MetaFit nasceu para devolver esse tempo, com cobrança, entrega e acompanhamento no automático.</p>
+      </div>
+    </section>
+
+    <section class="l-section calc" id="conta" data-module="calculator" aria-labelledby="calc-title">
+      <div class="l-container l-stack">
+        <header class="section-head" data-reveal="head">
+          <p class="pill">Faça a conta</p>
+          <h2 class="title" data-split id="calc-title">Quanto a bagunça custa para a sua consultoria?</h2>
+        </header>
+        <div class="calc__grid">
+          <div class="card calc__inputs" data-reveal="card">
+            <div class="calc__fields">
+              <div class="calc__field">
+                <label for="calc-students">Alunos ativos</label>
+                <output class="calc__value" for="calc-students" data-calc="students-out">40</output>
+                <input class="range" id="calc-students" type="range" min="5" max="200" step="1" value="40" data-calc="students">
+              </div>
+              <div class="calc__field">
+                <label for="calc-fee">Mensalidade média</label>
+                <output class="calc__value" for="calc-fee" data-calc="fee-out">R$ 250</output>
+                <input class="range" id="calc-fee" type="range" min="80" max="800" step="10" value="250" data-calc="fee">
+              </div>
+            </div>
+            <p class="calc__note">Estimativa ajustável: considera que 1 em cada 10 alunos atrasa e 1 em cada 20 não renova. Mude os valores para a sua realidade.</p>
+          </div>
+          <div class="card card--soft calc__result" data-reveal="card">
+            <p class="calc__label">Você pode estar deixando na mesa</p>
+            <p class="calc__total" aria-live="polite"><strong data-calc="month">R$ 1.500</strong><span>por mês</span></p>
+            <ul class="calc__parts" role="list">
+              <li><b data-calc="late">R$ 1.000</b><span data-calc="late-label">4 alunos atrasam ou somem sem pagar</span></li>
+              <li><b data-calc="churn">R$ 500</b><span data-calc="churn-label">2 alunos não renovam</span></li>
+            </ul>
+          </div>
+          <fieldset class="card calc__pains" data-reveal="card">
+            <legend class="calc__pains-title">Quantas dessas já aconteceram com você?</legend>
+            <div class="calc__options">
+              <label class="chip"><input class="u-visually-hidden" type="checkbox" data-calc="pain" checked><span class="chip__box"></span><span>Esqueci de cobrar uma renovação</span></label>
+              <label class="chip"><input class="u-visually-hidden" type="checkbox" data-calc="pain" checked><span class="chip__box"></span><span>Respondi aluno no WhatsApp depois das 22h</span></label>
+              <label class="chip"><input class="u-visually-hidden" type="checkbox" data-calc="pain" checked><span class="chip__box"></span><span>Não sabia quem estava com pagamento atrasado</span></label>
+              <label class="chip"><input class="u-visually-hidden" type="checkbox" data-calc="pain"><span class="chip__box"></span><span>Perdi o PDF do treino de um aluno</span></label>
+              <label class="chip"><input class="u-visually-hidden" type="checkbox" data-calc="pain"><span class="chip__box"></span><span>Montei a mesma dieta do zero de novo</span></label>
+            </div>
+          </fieldset>
+          <div class="card calc__score" data-reveal="card">
+            <p class="calc__count" aria-live="polite"><span data-calc="pain-count">3</span> de 5</p>
+            <p class="calc__verdict" data-calc="verdict">Sua consultoria já está perdendo dinheiro. A MetaFit resolve os 5 itens.</p>
+            <a class="button" href="#planos"><span>Quero parar de perder dinheiro</span><span class="button__icon"><img src="assets/icons/seta.svg" alt="" width="16" height="16"></span></a>
+          </div>
+        </div>
       </div>
     </section>
 
