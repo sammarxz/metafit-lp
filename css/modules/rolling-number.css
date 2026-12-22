@@ -1,0 +1,17 @@
+/* Número que rola: cada algarismo é uma roda (js/core/rolling-number.js) */
+.roll, .roll i { font-style: normal; }
+.roll { display: inline-block; white-space: nowrap; }
+.roll__prefix { white-space: pre; }
+.roll__probe { position: absolute; visibility: hidden; }
+.roll__col {
+  position: relative; display: inline-block; box-sizing: content-box; padding-inline: .06em; margin-inline: -.06em;
+  -webkit-mask-image: linear-gradient(transparent, #000 11%, #000 89%, transparent);
+  mask-image: linear-gradient(transparent, #000 11%, #000 89%, transparent);
+  transition: width .4s var(--e-out), opacity .3s ease;
+}
+.roll__col--mark { -webkit-mask-image: none; mask-image: none; }
+.roll__col.is-out { width: 0 !important; opacity: 0; }
+.roll__size { display: block; width: 0; visibility: hidden; }
+.roll__col--mark .roll__size { visibility: visible; }
+.roll__strip { position: absolute; top: 0; left: .06em; will-change: transform; }
+.roll__digit { display: block; }
