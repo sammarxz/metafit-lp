@@ -31,6 +31,9 @@
   <link rel="stylesheet" href="css/modules/features.css">
   <link rel="stylesheet" href="css/modules/proof.css">
   <link rel="stylesheet" href="css/modules/pricing.css">
+  <link rel="stylesheet" href="css/modules/faq.css">
+  <link rel="stylesheet" href="css/modules/cta.css">
+  <link rel="stylesheet" href="css/modules/footer.css">
   <link rel="stylesheet" href="css/modules/modal.css">
   <link rel="stylesheet" href="css/state/state.css">
 </head>
@@ -378,7 +381,62 @@
       </div>
     </section>
 
+    <section class="l-section faq" id="duvidas" data-module="accordion" aria-labelledby="faq-title">
+      <div class="l-container faq__grid">
+        <div class="faq__intro" data-reveal="head">
+          <p class="pill">Dúvidas</p>
+          <h2 class="title" data-split id="faq-title">Antes de testar.</h2>
+          <p class="faq__lead">O que mais perguntam pra gente antes de começar.</p>
+          <p class="faq__more">Ficou alguma dúvida?</p>
+          <a class="button" href="https://wa.me/5512981761453" target="_blank" rel="noopener"><span>Falar no WhatsApp</span><span class="button__icon"><img src="assets/icons/seta.svg" alt="" width="16" height="16"></span></a>
+        </div>
+        <div>
+          <details class="faq__item" data-reveal open><summary>Quanto custa de verdade, com a taxa?<span class="faq__icon" aria-hidden="true"></span></summary><div class="faq__a"><p>Os planos vão de R$ 67 a R$ 117 por mês, conforme o número de alunos. Nas vendas pelo MetaFit Pay, a taxa é de 6,99% + R$ 2,50 por venda. Num plano de R$ 200, você recebe R$ 183,52.</p></div></details>
+          <details class="faq__item" data-reveal><summary>Preciso de cartão para testar?<span class="faq__icon" aria-hidden="true"></span></summary><div class="faq__a"><p>Não. São 10 dias grátis, sem cartão e sem fidelidade.</p></div></details>
+          <details class="faq__item" data-reveal><summary>Meus alunos vão conseguir usar?<span class="faq__icon" aria-hidden="true"></span></summary><div class="faq__a"><p>Sim. O app do aluno é grátis, para iPhone e Android, e ele entra com e-mail ou celular.</p></div></details>
+          <details class="faq__item" data-reveal><summary>Perco meu histórico se trocar de plataforma?<span class="faq__icon" aria-hidden="true"></span></summary><div class="faq__a"><p>Não. A equipe migra seus alunos, e da MFIT e da Prime Coaching dá para trazer clientes, produtos, dietas e treinos pela extensão do Chrome.</p></div></details>
+          <details class="faq__item" data-reveal><summary>Dá trabalho configurar?<span class="faq__icon" aria-hidden="true"></span></summary><div class="faq__a"><p>O primeiro acesso tem um passo a passo de seis etapas, com vídeo em cada uma. Quem prefere pode explorar sozinho.</p></div></details>
+          <!-- PROVISÓRIO: confirmar esta resposta e ligar à Política de Privacidade. -->
+          <details class="faq__item" data-reveal><summary>Os dados dos meus alunos ficam seguros?<span class="faq__icon" aria-hidden="true"></span></summary><div class="faq__a"><p>Sim. Os dados são criptografados.</p></div></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta" aria-labelledby="cta-title">
+      <div class="l-container">
+        <div class="cta__card" data-scrub="1,0.82">
+          <div class="cta__decor" aria-hidden="true">
+            <img class="cta__glow cta__glow--1" src="assets/img/cta-glow-1.svg" alt="">
+            <img class="cta__raio" src="assets/img/cta-raio.svg" alt="">
+          </div>
+          <div class="cta__leo"><img src="assets/img/leo-recorte.webp" alt="Leo Stronda de braços cruzados, com a regata MetaFit" width="1080" height="1617" loading="lazy"></div>
+          <div class="cta__shade" aria-hidden="true"><img class="cta__glow cta__glow--2" src="assets/img/cta-glow-2.svg" alt=""></div>
+          <div class="cta__text" data-reveal="head">
+            <h2 id="cta-title" data-split>Volte a treinar.</h2>
+            <p>Cobrança, lembretes e acompanhamento dos seus alunos rodam no automático. O tempo que sobra volta para o seu treino.</p>
+            <a class="button button--light" href="#planos"><span>Testar grátis por 10 dias</span><span class="button__icon"><img src="assets/icons/seta.svg" alt="" width="16" height="16"></span></a>
+            <small>Sem cartão e sem fidelidade. Vem de outra plataforma? A gente migra seus alunos.</small>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
+
+  <footer class="footer">
+    <div class="l-container">
+      <div class="footer__top">
+        <div class="footer__brand"><img src="assets/svg/logo.svg" alt="MetaFit" width="97" height="29"><p>Venda, cobrança, treino e dieta de quem vende consultoria online, num lugar só.</p></div>
+        <!-- PROVISÓRIO: Instagram, Termos e Política ainda levam ao topo. -->
+        <nav class="footer__nav" aria-label="Rodapé">
+          <div><p>Produto</p><ul role="list"><li><a href="#recursos">Recursos</a></li><li><a href="#app-do-aluno">App do aluno</a></li><li><a href="#planos">Planos</a></li><li><a href="#duvidas">Dúvidas</a></li></ul></div>
+          <div><p>Contato</p><ul role="list"><li><a href="mailto:contato@metafit.cc">contato@metafit.cc</a></li><li><a href="https://wa.me/5512981761453" target="_blank" rel="noopener">WhatsApp</a></li><li><a href="#topo">Instagram</a></li></ul></div>
+          <div><p>Legal</p><ul role="list"><li><a href="#topo">Termos de Uso</a></li><li><a href="#topo">Política de Privacidade</a></li></ul></div>
+        </nav>
+      </div>
+      <p class="footer__legal"><span>© 2026 MetaFit · CNPJ 39.695.851/0001-31 · São José dos Campos, SP</span><span>Feito para quem vende consultoria online</span></p>
+    </div>
+    <p class="footer__word" data-scrub="1,1" data-split-chars aria-hidden="true">MetaFit</p>
+  </footer>
 
   <dialog class="modal" data-modal="video" aria-labelledby="modal-title" data-native-scroll>
     <div class="modal__player" data-modal="player"></div>

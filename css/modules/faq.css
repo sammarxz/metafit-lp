@@ -1,0 +1,15 @@
+/* Dúvidas */
+.faq__grid { display: grid; grid-template-columns: 540fr 572fr; gap: 48px; align-items: start; }
+.faq__intro { display: grid; justify-items: start; }
+.faq__intro .title { margin: 40px 0 16px; }
+.faq__lead { color: var(--c-ink-2); }
+.faq__more { margin: 48px 0 16px; font-weight: 600; line-height: 1.4; }
+.faq__item { border-bottom: 1px solid var(--c-line); }
+.faq__item summary { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-block: 22px; font-size: clamp(1.125rem, 1rem + .4vw, 1.25rem); font-weight: 600; line-height: 1.25; letter-spacing: -.02em; list-style: none; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.faq__item summary::-webkit-details-marker { display: none; }
+.faq__icon { flex: none; width: 36px; height: 36px; border-radius: 50%; background: var(--c-muted) url("../../assets/icons/mais.svg") center / 16px no-repeat; transition: background-color var(--d-fast); }
+.faq__item[open] .faq__icon { background: var(--c-ink) url("../../assets/icons/menos.svg") center / 16px no-repeat; }
+.faq__a { overflow: hidden; margin-top: -12px; }
+.faq__a p { max-width: 560px; padding-bottom: 22px; font-size: .9375rem; line-height: 1.5; color: var(--c-ink-2); text-wrap: pretty; }
+@media (hover: hover) { .faq__item:not([open]) summary:hover .faq__icon { background-color: var(--c-line); } }
+@media (max-width: 900px) { .faq__grid { grid-template-columns: 1fr; } .faq__intro .title { margin-top: 16px; } .faq__more { margin-top: 24px; } }

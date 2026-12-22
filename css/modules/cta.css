@@ -1,0 +1,25 @@
+/* Chamada final — o Leo sai por cima do card */
+.cta { padding-block: 48px; }
+.cta__card { position: relative; min-height: 421px; padding: 64px; border-radius: var(--r-card); background: var(--c-ink); color: #fff; }
+.cta__decor, .cta__shade { position: absolute; inset: 0; overflow: hidden; border-radius: inherit; pointer-events: none; }
+.cta__glow, .cta__raio { position: absolute; max-width: none; }
+.cta__glow--1 { right: -46px; top: 23px; }
+.cta__raio { right: 67px; top: -195px; }
+.cta__glow--2 { right: -349px; top: -338px; mix-blend-mode: screen; }
+.cta__leo { position: absolute; right: 23px; bottom: 0; width: 539px; height: 639px; overflow: hidden; pointer-events: none; }
+.cta__leo img { width: 100.13%; max-width: none; }
+.cta__shade { background: linear-gradient(180deg, rgb(24 24 27 / 0) 46%, rgb(24 24 27 / .5) 100%); }
+.cta__text { position: relative; display: grid; justify-items: start; max-width: 580px; }
+.cta h2 { margin-bottom: 11px; font-size: clamp(3.5rem, 1.6rem + 6vw, 6.574rem); font-weight: 500; line-height: .95; letter-spacing: -.05em; white-space: nowrap; }
+.cta__text p { max-width: 560px; margin-bottom: 28px; font-size: clamp(1.0625rem, 1rem + .4vw, 1.25rem); line-height: 1.4; letter-spacing: -.02em; text-wrap: pretty; }
+.cta__text small { margin-top: 14px; font-size: .9375rem; line-height: 1.4; opacity: .75; }
+@media (max-width: 1160px) { .cta__leo { right: -60px; } .cta__raio { right: -10px; } .cta__text { max-width: 480px; } .cta h2 { font-size: clamp(3.25rem, 1.6rem + 4.6vw, 5rem); } }
+@media (max-width: 900px) {
+  .cta__card { padding: 40px 24px 380px; }
+  .cta__leo { right: auto; left: 50%; width: 340px; height: 403px; transform: translateX(-50%); }
+  .cta__raio { right: auto; left: calc(50% - 220px); top: auto; bottom: -260px; }
+  .cta__glow--1 { right: auto; left: calc(50% - 412px); top: auto; bottom: -260px; }
+  .cta__glow--2 { display: none; }
+  /* as linhas só aparecem atrás do Leo, nunca atrás do texto */
+  .cta__decor { -webkit-mask-image: linear-gradient(0deg, #000 280px, transparent 372px); mask-image: linear-gradient(0deg, #000 280px, transparent 372px); }
+}
