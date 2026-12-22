@@ -6,6 +6,8 @@
   pointer-events: none;
 }
 .header.is-hidden { transform: translateY(-180%); }
+/* Com uma seção presa na tela (is-scene), o menu não cobre o título */
+.is-scene .header:not(:focus-within, :has([aria-expanded="true"])) { transform: translateY(-180%); }
 .header__bar {
   position: relative; pointer-events: auto;
   display: flex; align-items: center; justify-content: space-between; gap: 16px;

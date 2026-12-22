@@ -63,5 +63,25 @@
   .wa__stage { grid-template-columns: 1fr 1fr; align-items: center; column-gap: 24px; }
   .wa__crop { grid-row: 1 / 3; } .wa__triggers { align-self: end; } .wa__panel { align-self: start; }
 }
+
+/* Painel: cada envio passa por fila → enviando → enviada (textos em whatsapp-chat.js) */
+.wa__panel .row { transition: background-color .35s, opacity .35s; }
+.wa__panel .row .tag { transition: background-color .35s, color .35s; }
+.wa__panel .row.is-queued { opacity: .5; }
+.wa__panel .row.is-queued .tag { background: #fff; color: var(--c-ink-2); }
+.wa__panel .row.is-sending { background: var(--c-brand-soft); }
+.wa__panel .row.is-sending .tag { background: #fff; color: var(--c-brand-ink); }
+.wa__panel .row.is-sent .tag { animation: in-pop .5s var(--e-spring); }
+
+/* Presa na tela (is-pinned): a rolagem comanda a conversa. O ::after é o percurso da rolagem.
+   No celular não prende: a conversa aparece completa.
+   --wa-top, --wa-scale e --wa-shrink vêm do JS, que encaixa tudo na altura da tela. */
+.wa { --wa-travel: 170svh; }
+.wa.is-pinned .wa__pin { position: sticky; top: var(--wa-top); gap: 24px; }
+.wa.is-pinned .wa__track::after { content: ""; display: block; height: var(--wa-travel); }
+.wa.is-pinned .section-head { gap: 12px; }
+.wa.is-pinned .wa__stage { scale: var(--wa-scale); transform-origin: 50% 0; margin-bottom: calc(var(--wa-shrink) * -1); }
+@media (min-width: 1200px) { .wa.is-pinned :is(.title, .lead) { max-width: none; } } /* uma linha cada: sobra altura para o celular */
+
 @media (max-width: 420px) { .wa__crop { padding-inline: 0; } }
 @media (max-width: 351px) { .wa__phone { zoom: .88; } }
