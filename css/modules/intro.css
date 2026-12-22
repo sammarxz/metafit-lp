@@ -1,0 +1,17 @@
+/* Abertura — tela laranja que encolhe até virar o quadradinho do logo (js/modules/intro.js) */
+.intro { position: fixed; inset: 0; z-index: var(--z-intro); display: none; place-content: center; justify-items: center; gap: clamp(12px, 2vw, 24px); background: var(--c-brand); color: #fff; cursor: pointer; will-change: clip-path; }
+.is-intro .intro { display: grid; }
+
+.intro__logo { width: clamp(248px, 40vw, 560px); height: auto; overflow: hidden; }
+.intro__tile { fill: #fff; transform-origin: 9.18px 14.37px; transform: scale(0); transition: transform .8s var(--e-out); }
+.intro__bolt { fill: var(--c-brand); fill-opacity: 0; stroke: var(--c-brand); stroke-width: .5; stroke-linejoin: round; stroke-dasharray: 1.05; stroke-dashoffset: 1.05; transition: stroke-dashoffset .8s var(--e-in-out) .2s, fill-opacity .3s ease .78s, stroke-width .4s ease 1s; }
+.is-drawing .intro__tile { transform: none; }
+.is-drawing .intro__bolt { stroke-dashoffset: 0; fill-opacity: 1; stroke-width: 0; }
+.intro__char { fill: #fff; transform: translateY(24px); transition: transform .95s var(--e-out) calc(var(--i) * 42ms); }
+.is-named .intro__char { transform: none; }
+
+.intro__tag { overflow: hidden; font-size: clamp(1.0625rem, .9rem + .8vw, 1.5rem); font-weight: 500; line-height: 1.4; letter-spacing: -.02em; }
+.intro__tag span { display: block; transform: translateY(110%); transition: transform .95s var(--e-out) .38s; }
+.is-named .intro__tag span { transform: none; }
+
+.intro.is-leaving :is(.intro__logo, .intro__tag) { opacity: 0; transform: translateY(-28px) scale(.97); transition: opacity .32s ease, transform .5s var(--e-in-out); }
