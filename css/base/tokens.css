@@ -25,7 +25,6 @@
 
   /* Raio */
   --r-card: 32px;
-  --r-window: 30px;   /* linha 14 + respiro 16 */
   --r-row: 14px;
   --r-full: 999px;
 
@@ -39,6 +38,7 @@
   /* Sombras */
   --sh-window: 0 0 0 1px rgb(0 0 0 / .06), 0 1px 2px -1px rgb(0 0 0 / .06), 0 12px 32px rgb(23 23 26 / .08);
   --sh-float: 0 18px 40px rgb(23 23 26 / .1);
+  --sh-phone: 0 20px 50px rgb(23 23 26 / .16);
 
   /* Movimento */
   --e-out: cubic-bezier(.16, 1, .3, 1);

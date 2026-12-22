@@ -11,7 +11,7 @@
 .fit__card h3 { margin-bottom: 14px; font-size: 1.375rem; font-weight: 600; line-height: 1.2; letter-spacing: -.02em; }
 .fit__card ul { display: grid; gap: 14px; }
 .fit__card li { display: flex; gap: 12px; line-height: 1.45; }
-.fit__card li img { flex: none; margin-top: 3px; }
+.fit__card li .icon { flex: none; margin-top: 3px; }
 .fit__card--no li { color: var(--c-ink-2); }
 @media (max-width: 1080px) { .trial__days { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 700px) { .fit { grid-template-columns: 1fr; } }

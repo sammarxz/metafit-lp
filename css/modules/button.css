@@ -11,13 +11,13 @@
 .button__icon {
   display: grid; place-items: center; flex: none;
   width: 36px; height: 36px; border-radius: 50%;
-  background: var(--c-brand);
+  background: var(--c-brand); color: var(--c-ink);
   overflow: hidden;
 }
 /* A seta sai por cima e volta por baixo */
 @keyframes arrow { 45% { transform: translate(26px, -26px); } 45.1% { transform: translate(-26px, 26px); } }
 .button--outline { border: 1px solid var(--c-ink); padding: 7px 7px 7px 21px; background: var(--c-page); color: var(--c-ink); }
-.button--outline .button__icon { background: var(--c-ink); }
+.button--outline .button__icon { background: var(--c-ink); color: #fff; }
 .button--light { background: var(--c-muted); color: var(--c-ink); }
 .button--full { display: flex; justify-content: space-between; width: 100%; }
 .button:focus-visible { border-radius: var(--r-full); }
@@ -26,5 +26,5 @@
   .button:hover { background: #2e2e33; }
   .button--outline:hover { background: var(--c-muted); }
   .button--light:hover { background: #fff; }
-  .button:hover .button__icon img { animation: arrow .5s var(--e-in-out); }
+  .button:hover .button__icon .icon { animation: arrow .5s var(--e-in-out); }
 }

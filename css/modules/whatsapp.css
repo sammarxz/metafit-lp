@@ -12,7 +12,7 @@
 .wa__contact b { font-size: .9375rem; letter-spacing: -.01em; }
 .wa__contact small { font-size: .6875rem; color: #6b7175; }
 .wa__contact .wa__avatar { margin-left: 4px; }
-.wa__contact p ~ img + img { margin-left: 8px; }
+.wa__contact p ~ .icon + .icon { margin-left: 8px; }
 .wa__list { display: grid; align-content: start; gap: 12px; padding: 10px 14px 0 18px; list-style: none; }
 .wa__day { justify-self: center; padding: 6px 14px; border-radius: 10px; background: #fcfbf9; box-shadow: 0 .5px 1px rgb(0 0 0 / .12); color: #0a0a0a; font-size: .6875rem; font-weight: 600; line-height: 11px; }
 /* Alturas fixas: o centro de cada mensagem casa com a linha pontilhada */
@@ -22,8 +22,8 @@
 .msg--sent .msg__bubble { width: auto; padding-right: 64px; background: #d0fecf; white-space: nowrap; }
 .msg time { position: absolute; right: 10px; bottom: 5px; font-size: .625rem; line-height: 12px; letter-spacing: 0; color: #6b7175; }
 .msg--sent time { right: 26px; }
-.msg__tail { position: absolute; left: -7px; bottom: 0; }
-.msg--sent .msg__tail { left: auto; right: -7px; }
+.msg__tail { position: absolute; left: -7px; bottom: 0; color: #fff; }
+.msg--sent .msg__tail { left: auto; right: -7px; color: #d0fecf; }
 .msg__read { position: absolute; right: 8px; bottom: 6px; }
 .wa__composer { display: flex; align-items: center; gap: 12px; height: 84px; margin-top: 8px; padding: 0 14px 38px 12px; border-top: .5px solid #d5d3cf; background: #f6f6f6; }
 .wa__input { flex: 1; display: flex; align-items: center; justify-content: flex-end; height: 30px; padding-right: 9px; border: .5px solid #cfcfcf; border-radius: 15px; background: #fff; }
@@ -34,7 +34,7 @@
 .wa__trigger b { display: block; font-size: .875rem; line-height: 1.25; white-space: nowrap; }
 .wa__trigger small { display: block; font-size: .75rem; line-height: 1.25; color: var(--c-ink-2); }
 .wa__links { display: none; }
-.wa__panel { display: grid; gap: 11px; padding: 20px 18px; border-radius: var(--r-card); background: #fff; box-shadow: var(--sh-window); }
+.wa__panel { display: grid; gap: 11px; padding: 19px 17px; border: 1px solid transparent; border-radius: var(--r-card); background: #fff; box-shadow: var(--sh-window); }
 .wa__panel-title { font-size: .9375rem; font-weight: 600; line-height: 1.3; }
 .wa__panel .rows { gap: 11px; }
 .wa__panel .row { padding: 11px 10px 11px 9px; }
@@ -51,12 +51,12 @@
   .wa__stage { display: block; height: 596px; overflow: hidden; }
   .wa__stage::before { content: ""; position: absolute; inset: 116px 0 0; border-radius: var(--r-card); background: var(--c-muted); }
   .wa__crop { position: absolute; left: 370px; top: 0; width: 420px; padding: 0 50px; background: none; border-radius: 0; }
-  .wa__phone { box-shadow: 0 20px 50px rgb(23 23 26 / .16); }
+  .wa__phone { box-shadow: var(--sh-phone); }
   .wa__trigger { position: absolute; left: 138px; width: 222px; background: #fff; }
   .wa__trigger--1 { top: 179px; } .wa__trigger--2 { top: 288px; } .wa__trigger--3 { top: 458px; }
   .wa__links { display: block; }
   .wa__link { position: absolute; left: 362px; display: flex; align-items: center; height: 8px; z-index: 2; }
-  .wa__link img:first-child { height: 1.5px; } .wa__link img:last-child { margin-left: -6px; }
+  .wa__link .icon:first-child { height: 1.5px; } .wa__link .icon:last-child { margin-left: -6px; }
   .wa__link--1 { top: 207px; } .wa__link--2 { top: 316px; } .wa__link--3 { top: 486px; }
   .wa__panel { position: absolute; left: 800px; top: 179px; width: 300px; height: 343px; align-content: space-between; box-shadow: none; }
 }

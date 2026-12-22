@@ -1,30 +1,30 @@
 /* Telas do app do aluno. 1em = 10px num celular de 284px; tudo escala com a largura da tela */
-.app { padding: 0 1.2em; font: 500 calc(100cqw / 28.4)/1.3 var(--f-text); color: var(--c-ink); }
+.app { --icon-stroke: 1.75px; padding: 0 1.2em; font: 500 calc(100cqw / 28.4)/1.3 var(--f-text); color: var(--c-ink); }
 .app b { font-weight: 600; }
 .app small { display: block; font-size: 1.1em; color: var(--c-ink-2); }
-.app__status { display: flex; align-items: center; justify-content: space-between; height: 4.4em; padding: .6em 1.2em 0 1.4em; }
+.app__status { display: flex; align-items: center; justify-content: space-between; height: 4.4em; padding: .6em 1.2em 0 1.4em; color: #0a0a0a; }
 .app__status span { font-size: 1.35em; font-weight: 600; }
-.app__status img { width: 5.4em; }
+.app__status .icon { width: 5.4em; }
 .app__title { display: block; font-size: 2.1em; line-height: 1.15; letter-spacing: -.02em; }
 
-.app__hero { padding: 1.4em; border-radius: 2.2em; background: var(--c-ink); color: #fff; }
+.app__hero { padding: 1.4em; border-radius: 2.8em; background: var(--c-ink); color: #fff; }
 .app__hero small { margin-top: .3em; color: #a1a1aa; }
 .app__date { display: flex; align-items: center; gap: .6em; margin-bottom: .6em; color: #a1a1aa; }
 .app__date::first-line { font-size: 1.1em; }
 .app__chat, .app__user { display: grid; place-items: center; width: 2.8em; height: 2.8em; border-radius: 50%; background: rgb(255 255 255 / .1); }
-.app__chat { margin-left: auto; } .app__chat img { width: 1.5em; }
+.app__chat { margin-left: auto; color: #fff; } .app__chat .icon { width: 1.5em; }
 .app__user { background: var(--c-brand); color: var(--c-ink); font-weight: 700; }
 .app__tabs { display: grid; grid-template-columns: 1fr 1fr; margin-top: 1.4em; padding: .4em; border-radius: 99em; background: rgb(255 255 255 / .1); text-align: center; }
 .app__tabs span { padding: .75em 0; border-radius: 99em; font-size: 1.2em; line-height: 1.2; color: #d4d4d8; }
 .app__tabs .is-on { background: var(--c-brand); color: var(--c-ink); font-weight: 600; }
 .app__stats { display: grid; grid-template-columns: 1fr 1fr; gap: .8em; margin-top: 1.2em; }
 .app__stats > span { display: flex; align-items: center; gap: .7em; padding: .9em; border-radius: 1.4em; background: rgb(255 255 255 / .1); }
-.app__stats img { width: 1.8em; }
+.app__stats .icon { width: 1.8em; }
 .app__stats b { font-size: 1.3em; } .app__stats small { margin: 0; font-size: .95em; }
 
 .app__calendar { margin-top: 1.2em; padding: 1.4em 1.2em; border-radius: 2.2em; background: var(--c-muted); }
 .app__month { position: relative; text-align: center; }
-.app__month > img { position: absolute; left: 0; top: .2em; width: 3em; padding: .7em; border-radius: 50%; background: #fff; }
+.app__month > .icon { position: absolute; left: 0; top: .2em; width: 3em; padding: .7em; border-radius: 50%; background: #fff; }
 .app__month b { font-size: 1.5em; }
 .app__week, .app__days { display: grid; grid-template-columns: repeat(7, 1fr); justify-items: center; text-align: center; }
 .app__week { margin: 1.2em 0 .6em; color: var(--c-ink-3); }
@@ -32,14 +32,14 @@
 .app__days i { display: grid; place-items: center; width: 2.33em; height: 2.33em; border-radius: .75em; font-size: 1.2em; font-style: normal; color: var(--c-ink-3); }
 .app__days i:first-child { grid-column: 4; } /* 1º de julho de 2026 cai na quarta */
 .app__days .is-done { background: var(--c-brand); color: var(--c-ink); font-weight: 600; }
-.app__days .is-today { box-shadow: inset 0 0 0 1.5px var(--c-ink); color: var(--c-ink); font-weight: 600; }
+.app__days .is-today { outline: 1.5px solid var(--c-ink); outline-offset: -1.5px; color: var(--c-ink); font-weight: 600; }
 .app__legend { display: flex; align-items: center; gap: .6em; margin-top: 1.3em; color: var(--c-ink-2); }
 .app__legend .dot + .dot { margin-left: .8em; background: #d4d4d8; }
 
 .app__label { margin: 1.3em .4em .6em; color: var(--c-ink-2); font-weight: 600; }
-.app__todo { display: flex; align-items: center; gap: 1em; padding: 1em; border-radius: 1.8em; background: var(--c-brand-soft); }
-.app__todo b { font-size: 1.3em; } .app__todo > img { width: 1.6em; margin-left: auto; }
-.app__icon { display: grid; place-items: center; width: 3.4em; height: 3.4em; border-radius: 1.1em; background: #fff; } .app__icon img { width: 1.8em; }
+.app__todo { display: flex; align-items: center; gap: 1em; padding: 1em; border-radius: 2.1em; background: var(--c-brand-soft); }
+.app__todo b { font-size: 1.3em; } .app__todo > .icon { width: 1.6em; margin-left: auto; }
+.app__icon { display: grid; place-items: center; width: 3.4em; height: 3.4em; border-radius: 1.1em; background: #fff; } .app__icon .icon { width: 1.8em; }
 .app__workout { padding: 1.4em; border-radius: 2.2em; background: var(--c-brand); }
 .app__workout p { display: flex; gap: .5em; margin-bottom: 1em; }
 .app__workout p span { padding: .35em .9em; border-radius: 99em; background: rgb(255 255 255 / .35); font-weight: 600; }
@@ -47,16 +47,16 @@
 .app__workout small { margin-top: .2em; color: var(--c-ink); }
 .app__pair { display: grid; grid-template-columns: 1fr 1fr; gap: .8em; margin-top: .8em; }
 .app__pair p { padding: 1.2em; border-radius: 1.8em; background: var(--c-muted); }
-.app__pair img { width: 1.8em; margin-bottom: .5em; } .app__pair b { font-size: 1.7em; }
+.app__pair .icon { width: 1.8em; margin-bottom: .5em; } .app__pair b { font-size: 1.7em; }
 .app__pair i { display: block; height: .5em; margin-top: .6em; border-radius: 1em; background: linear-gradient(90deg, var(--c-brand) var(--v), #e4e4e7 0); }
 
 /* Treino em andamento */
 .app__bar { display: flex; align-items: center; gap: .8em; margin-bottom: 1.2em; }
-.app__bar > img { width: 3em; padding: .7em; border-radius: 50%; background: var(--c-muted); }
+.app__bar > .icon { width: 3em; padding: .7em; border-radius: 50%; background: var(--c-muted); }
 .app__bar > span { font-size: 1.6em; letter-spacing: -.01em; }
 .app__bar small { margin-left: auto; font-size: 1.2em; font-weight: 600; color: var(--c-brand-ink); }
-.app__exercise { margin-bottom: .8em; padding: 1.2em; border-radius: 2em; background: var(--c-muted); }
-.app__exercise.is-open { background: #fff; box-shadow: inset 0 0 0 1.5px var(--c-brand); }
+.app__exercise { margin-bottom: .8em; padding: 1.2em; border-radius: 2.6em; background: var(--c-muted); }
+.app__exercise.is-open { background: #fff; outline: 1.5px solid var(--c-brand); outline-offset: -1.5px; }
 .app__exercise-head { display: flex; align-items: center; gap: 1em; }
 .app__exercise-head b { font-size: 1.4em; }
 .is-open .app__icon { background: var(--c-brand-soft); }
@@ -65,12 +65,12 @@
 .app__cols { padding: 1.2em .6em .5em; color: var(--c-ink-2); }
 .app__cols span:nth-child(n + 3) { text-align: center; }
 .app__sets { display: grid; gap: .4em; }
-.app__sets li { padding: .6em; border-radius: 1.2em; }
+.app__sets li { padding: .6em; border-radius: 1.9em; }
 .app__sets .is-done { background: var(--c-ok-soft); }
 .app__sets b { font-size: 1.3em; } .app__sets span { font-size: 1.15em; color: var(--c-ink-2); }
 .app__sets em { padding: .35em 0; border: 1px solid var(--c-line); border-radius: .7em; background: #fff; font-size: 1.2em; font-style: normal; font-weight: 600; text-align: center; }
-.app__sets i { display: grid; place-items: center; width: 2.6em; height: 2.6em; border-radius: 50%; background: #d4d4d8; }
-.app__sets .is-done i { background: var(--c-ok-ink); } .app__sets i img { width: 1.3em; }
+.app__sets i { display: grid; place-items: center; width: 2.6em; height: 2.6em; border-radius: 50%; background: #d4d4d8; color: #fff; }
+.app__sets .is-done i { background: var(--c-ok-ink); } .app__sets i .icon { width: 1.3em; }
 .app__note { margin-top: .8em; padding: 1em 1.2em; border-radius: 1.4em; background: var(--c-brand-soft); }
 .app__note b { display: block; margin-bottom: .2em; color: var(--c-brand-ink); }
 
@@ -80,20 +80,20 @@
 .app__question { margin: 1em 0 .8em; font-size: 2em; font-weight: 600; line-height: 1.2; letter-spacing: -.02em; }
 .app__options { display: grid; gap: .8em; }
 .app__options li { display: flex; align-items: center; gap: .7em; padding: 1em 1.1em; border-radius: 1.1em; background: var(--c-muted); font-size: 1.35em; line-height: 1.2; }
-.app__options .is-on { background: var(--c-brand-soft); box-shadow: inset 0 0 0 1.5px var(--c-brand); font-weight: 600; }
-.app__options img { width: 1.2em; }
+.app__options .is-on { background: var(--c-brand-soft); outline: 1.5px solid var(--c-brand); outline-offset: -1.5px; font-weight: 600; }
+.app__options .icon { width: 1.2em; }
 .app__button { margin-top: 1.2em; padding: 1em; border-radius: 99em; background: var(--c-brand); font-size: 1.4em; font-weight: 600; line-height: 1.2; text-align: center; }
 
 /* Conversa no WhatsApp */
 .phone__screen--zap { background: #f5f1ea url("../../assets/img/zap-fundo.svg") 0 0 / 232px; }
 .phone__screen--zap .app { padding: 0; font-family: var(--f-ios); }
 .phone__screen--zap .app__status { height: 4.8em; padding-inline: 2.6em; background: #f6f6f6; }
-.app__contact { display: flex; align-items: center; gap: .9em; padding: .6em 1.4em 1em; border-bottom: .5px solid #d5d3cf; background: #f6f6f6; }
+.app__contact { display: flex; align-items: center; gap: .9em; padding: .6em 1.4em 1em; border-bottom: .5px solid #d5d3cf; background: #f6f6f6; color: #0a0a0a; --icon-stroke: 1.5px; }
 .app__contact span { flex: 1; } .app__contact b { font-size: 1.4em; }
-.app__contact img { width: 1.8em; } .app__contact img:first-child { width: 1em; } .app__contact img:nth-child(2) { width: 3.4em; }
+.app__contact .icon { width: 1.8em; } .app__contact .icon:first-child { width: 1em; } .app__contact img { width: 3.4em; }
 .app__messages { display: grid; gap: .9em; justify-items: start; padding: 1em 1.2em; }
 .app__messages li { position: relative; max-width: 82%; padding: .55em .8em 1.35em; border-radius: .9em; background: #fff; box-shadow: 0 1px .5px rgb(0 0 0 / .1); font-size: 1.3em; font-weight: 400; line-height: 1.35; }
 .app__messages time { position: absolute; right: .9em; bottom: .4em; font-size: .77em; color: #6b7175; }
 .app__messages .is-sent { justify-self: end; padding: .55em 5em .55em .8em; background: #d0fecf; }
-.app__messages .is-sent time { right: 2.6em; } .app__messages .is-sent img { position: absolute; right: .6em; bottom: .5em; width: 1.1em; }
+.app__messages .is-sent time { right: 2.6em; } .app__messages .is-sent .icon { position: absolute; right: .6em; bottom: .5em; width: 1.1em; }
 .app__messages .app__day { justify-self: center; padding: .4em 1.1em; font-size: 1.1em; font-weight: 600; }

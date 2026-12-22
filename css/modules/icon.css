@@ -1,0 +1,10 @@
+/* Ícones — um desenho por símbolo; cor e traço vêm do CSS.
+   O traço acompanha o peso do texto ao lado: 1,5 px no regular, 2 px no médio e no semibold. */
+.icon { flex: none; height: auto; fill: none; stroke: currentColor; stroke-width: var(--icon-stroke, 2px); stroke-linecap: round; stroke-linejoin: round; }
+.icon--regular { --icon-stroke: 1.5px; }
+.icon--brand { color: var(--c-brand); }
+.icon--brand-ink { color: var(--c-brand-ink); }
+.icon--ok { color: var(--c-ok-ink); }
+.icon--muted { color: var(--c-ink-3); }
+.icon--soft { color: #a1a1aa; }
+.icon--read { color: #1e8cfa; }

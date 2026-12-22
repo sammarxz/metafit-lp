@@ -6,6 +6,7 @@
 .proof__avatars { display: flex; }
 .proof__avatars > * { flex: none; width: 50px; height: 50px; margin: -3px; border-radius: 50%; }
 .proof__avatars > * + * { margin-left: -15px; }
+.proof__avatars img { outline: 1px solid rgb(0 0 0 / .1); outline-offset: -4px; }
 .proof__avatars i, .proof__avatars b { border: 3px solid var(--c-muted); background: #71717a; }
 .proof__avatars i + i { background: var(--c-ink-2); }
 .proof__avatars > :nth-child(1) { z-index: 3; } .proof__avatars > :nth-child(2) { z-index: 2; } .proof__avatars > :nth-child(3) { z-index: 1; }
@@ -24,7 +25,8 @@
 .video > span { position: absolute; z-index: 1; }
 .video__who { left: 32px; top: 32px; font-size: .9375rem; line-height: 1.2; }
 .video__who b { font-size: 1.0625rem; } .video__who small { font-size: .8125rem; }
-.video__play { left: 50%; top: 212px; display: grid; place-items: center; width: 64px; height: 64px; margin: -32px; border-radius: 50%; background: #fff; transition: transform .35s var(--e-out); }
+.video__play { left: 50%; top: 212px; display: grid; place-items: center; width: 64px; height: 64px; margin: -32px; border-radius: 50%; background: #fff; color: var(--c-ink); transition: transform .35s var(--e-out); }
+.video__play .icon { translate: 1px; } /* centro óptico do triângulo */
 .video__quote { left: 32px; right: 32px; bottom: 32px; font-size: 1.625rem; font-weight: 600; line-height: 1.18; letter-spacing: -.02em; }
 .video--long .video__quote { font-size: 1.125rem; font-weight: 500; line-height: 1.35; letter-spacing: 0; }
 @media (hover: hover) { .video:hover .video__play { transform: scale(1.08); } }

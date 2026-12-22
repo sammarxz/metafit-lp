@@ -7,7 +7,7 @@
 .feature__text > p:last-child { font-size: .9375rem; line-height: 1.45; color: var(--c-ink-2); text-wrap: pretty; }
 /* A tela encosta na base do card e continua para fora dele */
 .feature__visual { height: 384px; margin: 0 calc(var(--pad) * -1) calc(var(--pad) * -1) 0; }
-.feature__phone { width: 284px; margin-left: calc((100% - var(--pad) - 284px) / 2); box-shadow: 0 20px 50px rgb(23 23 26 / .14); }
+.feature__phone { width: 284px; margin-left: calc((100% - var(--pad) - 284px) / 2); box-shadow: var(--sh-phone); }
 .feature--wide { --pad: 36px; grid-column: span 2; flex-direction: row; gap: 32px; }
 .feature--wide .feature__text { flex: 0 1 270px; display: flex; flex-direction: column; }
 .feature--wide h3 { margin-top: auto; font-size: clamp(1.625rem, 1.2rem + 1.2vw, 2rem); line-height: 1.1; letter-spacing: -.03em; }

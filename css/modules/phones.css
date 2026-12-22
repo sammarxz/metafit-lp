@@ -1,6 +1,6 @@
 /* Dois celulares sobrepostos; no desktop se posicionam pelo card */
 .phones { display: contents; }
-.phones__device { position: absolute; right: 68px; top: 52px; width: 300px; box-shadow: 0 20px 50px rgb(23 23 26 / .16); }
+.phones__device { position: absolute; right: 68px; top: 52px; width: 300px; box-shadow: var(--sh-phone); }
 .phones__device--back { right: 312px; top: 116px; width: 264px; border-radius: 46px; }
 .phones__device--back .phone__screen { border-radius: 38px; }
 
