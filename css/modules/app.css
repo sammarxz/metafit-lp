@@ -90,7 +90,7 @@
 .phone__screen--zap .app__status { height: 4.8em; padding-inline: 2.6em; background: #f6f6f6; }
 .app__contact { display: flex; align-items: center; gap: .9em; padding: .6em 1.4em 1em; border-bottom: .5px solid #d5d3cf; background: #f6f6f6; color: #0a0a0a; --icon-stroke: 1.5px; }
 .app__contact span { flex: 1; } .app__contact b { font-size: 1.4em; }
-.app__contact .icon { width: 1.8em; } .app__contact .icon:first-child { width: 1em; } .app__contact img { width: 3.4em; }
+.app__contact .icon { width: 1.8em; } .app__contact .icon:first-child { width: 1em; } .app__contact img { width: 3.4em; border-radius: 50%; outline: 1px solid rgb(0 0 0 / .1); outline-offset: -1px; }
 .app__messages { display: grid; gap: .9em; justify-items: start; padding: 1em 1.2em; }
 .app__messages li { position: relative; max-width: 82%; padding: .55em .8em 1.35em; border-radius: .9em; background: #fff; box-shadow: 0 1px .5px rgb(0 0 0 / .1); font-size: 1.3em; font-weight: 400; line-height: 1.35; }
 .app__messages time { position: absolute; right: .9em; bottom: .4em; font-size: .77em; color: #6b7175; }

@@ -12,9 +12,8 @@
 .board__card { padding: 8px; border-radius: 16px; background: #fff; }
 .board__card.is-dragged { position: relative; z-index: 1; rotate: -4deg; translate: -14px 4px; outline: 1.5px solid var(--c-brand); box-shadow: 0 14px 28px rgb(242 92 15 / .22); }
 .board__who { display: grid; grid-template-columns: 28px 1fr; column-gap: 8px; line-height: 1.2; }
-.board__who span { grid-row: span 2; display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: var(--c-ink); color: #fff; font: 700 .625rem/1 var(--f-text); }
+.board__who img { grid-row: span 2; width: 28px; height: 28px; border-radius: 50%; outline: 1px solid rgb(0 0 0 / .1); outline-offset: -1px; }
 .board__who b { font-size: .8125rem; } .board__who small { font-size: .6875rem; color: var(--c-ink-2); }
-.is-dragged .board__who span { background: var(--c-brand); color: var(--c-ink); }
 .board__steps { display: flex; gap: 4px; margin: 8px 0; }
 .board__steps span { display: grid; place-items: center; width: 24px; height: 24px; border-radius: 7px; background: var(--c-muted); color: #a1a1aa; }
 .board__steps .is-done { background: var(--c-ok-soft); color: var(--c-ok-ink); }

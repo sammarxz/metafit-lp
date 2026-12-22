@@ -7,8 +7,7 @@
 .proof__avatars > * { flex: none; width: 50px; height: 50px; margin: -3px; border-radius: 50%; }
 .proof__avatars > * + * { margin-left: -15px; }
 .proof__avatars img { outline: 1px solid rgb(0 0 0 / .1); outline-offset: -4px; }
-.proof__avatars i, .proof__avatars b { border: 3px solid var(--c-muted); background: #71717a; }
-.proof__avatars i + i { background: var(--c-ink-2); }
+.proof__avatars img + img, .proof__avatars b { border: 3px solid var(--c-muted); }
 .proof__avatars > :nth-child(1) { z-index: 3; } .proof__avatars > :nth-child(2) { z-index: 2; } .proof__avatars > :nth-child(3) { z-index: 1; }
 .proof__avatars > * { position: relative; }
 .proof__avatars b { display: grid; place-items: center; background: var(--c-ink); color: #fff; font-size: .625rem; line-height: 1; }

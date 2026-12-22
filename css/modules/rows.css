@@ -1,7 +1,7 @@
 /* Linhas e etiquetas das telas do produto */
 .rows { display: grid; gap: 8px; list-style: none; padding: 0; }
 .row { display: flex; align-items: center; gap: 10px; padding: 10px; border-radius: var(--r-row); background: var(--c-muted); }
-.row__avatar { display: grid; place-items: center; flex: none; width: 30px; height: 30px; border-radius: 50%; background: #fff; color: var(--c-ink-2); font: 700 .6875rem/1 var(--f-text); }
+.row__avatar { flex: none; width: 30px; height: 30px; border-radius: 50%; outline: 1px solid rgb(0 0 0 / .1); outline-offset: -1px; }
 .row__text { flex: 1; display: grid; gap: 2px; line-height: 1.2; white-space: nowrap; }
 .row__text > * { overflow: hidden; text-overflow: ellipsis; }
 .row__text b { font-size: .8125rem; }
