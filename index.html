@@ -24,6 +24,7 @@
   <link rel="stylesheet" href="css/modules/header.css">
   <link rel="stylesheet" href="css/modules/hero.css">
   <link rel="stylesheet" href="css/modules/rows.css">
+  <link rel="stylesheet" href="css/modules/week.css">
   <link rel="stylesheet" href="css/state/state.css">
 </head>
 <body>
@@ -73,6 +74,44 @@
             <span class="bars" aria-hidden="true"><i style="height:18px"></i><i style="height:28px"></i><i style="height:20px"></i><i style="height:30px"></i><i style="height:26px"></i><i style="height:40px"></i><i style="height:30px"></i></span>
           </div>
         </div>
+      </div>
+    </section>
+
+    <section class="l-section week" aria-labelledby="week-title">
+      <div class="l-container l-stack">
+        <div class="week__head">
+          <p class="pill" data-reveal>Sua semana hoje</p>
+          <h2 class="week__manifesto" data-scrub="0.9,0.5" data-scrub-words id="week-title">
+            <span class="week__ink">Você vende consultoria</span> <span class="thumb"><img src="assets/img/3d-cobranca.webp" alt="" width="110" height="110"></span> <span class="week__ink">para treinar gente.</span>
+            <span>Mas a semana vai embora</span> <span>cobrando Pix atrasado,</span>
+            <span>reenviando PDF</span> <span class="thumb"><img src="assets/img/3d-entrega.webp" alt="" width="110" height="110"></span> <span>e descobrindo tarde</span>
+            <span>que o aluno sumiu.</span> <span class="thumb thumb--tag"><img src="assets/img/3d-acompanhamento.webp" alt="" width="88" height="88"></span>
+          </h2>
+        </div>
+        <ul class="week__cards" role="list">
+          <li class="card week__card" data-reveal="card">
+            <span class="week__icon"><img src="assets/img/3d-cobranca.webp" alt="" width="150" height="150" loading="lazy"></span>
+            <p><b>Cobrança</b> Pix atrasado e cobrança no braço, todo mês.</p>
+          </li>
+          <li class="card week__card" data-reveal="card">
+            <span class="week__icon"><img src="assets/img/3d-entrega.webp" alt="" width="150" height="150" loading="lazy"></span>
+            <p><b>Entrega</b> Treino em PDF que o aluno perde no WhatsApp.</p>
+          </li>
+          <li class="card week__card week__card--wide" data-scrub="1,0.92" data-reveal="card">
+            <span class="week__icon"><img src="assets/img/3d-acompanhamento.webp" alt="" width="150" height="150" loading="lazy"></span>
+            <p><b>Acompanhamento</b> O aluno some e você só descobre no cancelamento.</p>
+            <div class="mini-phone" aria-hidden="true"><div class="mini-phone__screen">
+              <div class="mini-phone__status"><span>9:41</span><i></i><b></b></div>
+              <p class="mini-phone__title">Mensagens automáticas</p>
+              <ul class="rows" role="list">
+              <li class="row"><span class="row__avatar">RS</span><span class="row__text"><b>Rafael</b><small>Parabéns pelo aniversário</small></span><span class="tag tag--ok">Enviada</span></li>
+              <li class="row"><span class="row__avatar">BA</span><span class="row__text"><b>Bruno</b><small>Lembrete do formulário</small></span><span class="tag tag--ok">Enviada</span></li>
+              <li class="row"><span class="row__avatar">AL</span><span class="row__text"><b>Ana</b><small>Aviso de renovação</small></span><span class="tag tag--ok">Enviada</span></li>
+              </ul>
+            </div></div>
+          </li>
+        </ul>
+        <p class="week__closing" data-reveal="head" data-split>A MetaFit nasceu para devolver esse tempo, com cobrança, entrega e acompanhamento no automático.</p>
       </div>
     </section>
 
