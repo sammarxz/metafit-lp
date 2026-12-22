@@ -1,0 +1,35 @@
+/* Depoimentos em vídeo — trilho que sangra nas duas bordas */
+.proof { padding-block: clamp(72px, 5vw + 48px, 120px); overflow: clip; }
+.proof__head { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; }
+.proof__head .pill { margin-bottom: 16px; }
+.proof__trust { display: grid; justify-items: center; gap: 8px; font-size: .9375rem; font-weight: 500; line-height: 1.4; color: var(--c-ink-2); white-space: nowrap; }
+.proof__avatars { display: flex; }
+.proof__avatars > * { flex: none; width: 50px; height: 50px; margin: -3px; border-radius: 50%; }
+.proof__avatars > * + * { margin-left: -15px; }
+.proof__avatars i, .proof__avatars b { border: 3px solid var(--c-muted); background: #71717a; }
+.proof__avatars i + i { background: var(--c-ink-2); }
+.proof__avatars > :nth-child(1) { z-index: 3; } .proof__avatars > :nth-child(2) { z-index: 2; } .proof__avatars > :nth-child(3) { z-index: 1; }
+.proof__avatars > * { position: relative; }
+.proof__avatars b { display: grid; place-items: center; background: var(--c-ink); color: #fff; font-size: .625rem; line-height: 1; }
+
+.proof__track { display: flex; gap: 24px; margin-top: var(--s-gap); padding-inline: max(var(--s-gutter), calc((100vw - var(--w-content)) / 2)); overflow-x: auto; scroll-snap-type: x proximity; scrollbar-width: none; cursor: grab; }
+.proof__track::-webkit-scrollbar { display: none; }
+.proof__track li { flex: none; scroll-snap-align: center; }
+.proof__track.is-dragging { cursor: grabbing; scroll-snap-type: none; user-select: none; }
+.proof__track.is-dragging .video { pointer-events: none; }
+.video { position: relative; display: block; width: min(380px, 80vw); height: 480px; border-radius: var(--r-card); overflow: hidden; background: var(--c-ink-2); color: #fff; text-align: left; cursor: pointer; }
+.video:focus-visible { border-radius: var(--r-card); outline-offset: -4px; outline-color: #fff; }
+.video__img { width: 100%; height: 100%; object-fit: cover; }
+.video::after { content: ""; position: absolute; inset: 0; border-radius: inherit; background: linear-gradient(180deg, rgb(15 15 18 / .55) 0%, rgb(15 15 18 / 0) 30%, rgb(15 15 18 / 0) 55%, rgb(15 15 18 / .85) 100%); box-shadow: inset 0 0 0 1px rgb(0 0 0 / .1); }
+.video > span { position: absolute; z-index: 1; }
+.video__who { left: 32px; top: 32px; font-size: .9375rem; line-height: 1.2; }
+.video__who b { font-size: 1.0625rem; } .video__who small { font-size: .8125rem; }
+.video__play { left: 50%; top: 212px; display: grid; place-items: center; width: 64px; height: 64px; margin: -32px; border-radius: 50%; background: #fff; transition: transform .35s var(--e-out); }
+.video__quote { left: 32px; right: 32px; bottom: 32px; font-size: 1.625rem; font-weight: 600; line-height: 1.18; letter-spacing: -.02em; }
+.video--long .video__quote { font-size: 1.125rem; font-weight: 500; line-height: 1.35; letter-spacing: 0; }
+@media (hover: hover) { .video:hover .video__play { transform: scale(1.08); } }
+@media (max-width: 760px) {
+  .proof__head { flex-direction: column; align-items: flex-start; } .proof__trust { justify-items: start; }
+  .proof__track { gap: 12px; }
+  .video { height: 440px; } .video__who { left: 24px; top: 24px; } .video__quote { left: 24px; right: 24px; bottom: 24px; font-size: 1.375rem; } .video--long .video__quote { font-size: 1rem; }
+}

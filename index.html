@@ -29,6 +29,8 @@
   <link rel="stylesheet" href="css/modules/whatsapp.css">
   <link rel="stylesheet" href="css/modules/trial.css">
   <link rel="stylesheet" href="css/modules/features.css">
+  <link rel="stylesheet" href="css/modules/proof.css">
+  <link rel="stylesheet" href="css/modules/modal.css">
   <link rel="stylesheet" href="css/state/state.css">
 </head>
 <body>
@@ -304,7 +306,37 @@
       </div>
     </section>
 
+    <!-- PROVISÓRIO: textos entre colchetes, "Nome, perfil" e os vídeos precisam dos dados reais antes de publicar.
+         Para ligar um vídeo, preencha data-src="caminho/do/video.mp4" no botão. -->
+    <section class="l-section proof" id="depoimentos" data-module="video-modal carousel" aria-labelledby="proof-title">
+      <div class="l-container proof__head" data-reveal="head">
+        <div>
+          <p class="pill">Prova</p>
+          <h2 class="title" data-split id="proof-title">Quem já voltou a treinar.</h2>
+        </div>
+        <div class="proof__trust">
+          <p class="proof__avatars" aria-hidden="true"><img src="assets/img/avatar-leo.webp" alt="" width="50" height="50"><i></i><i></i><b>[nº]</b></p>
+          <p>[nº] alunos na consultoria</p>
+        </div>
+      </div>
+      <ul class="proof__track" data-reveal="track" role="list" tabindex="0" aria-label="Depoimentos em vídeo" data-carousel="track">
+        <li><button class="video" type="button" data-video="Nome, perfil" data-poster="assets/img/depoimento-1.webp" data-src=""><img class="video__img" src="assets/img/depoimento-1.webp" alt="" width="380" height="480" loading="lazy" draggable="false"><span class="video__who"><b>Nome, perfil</b> · <small>personal online</small></span><span class="video__play"><img src="assets/icons/play.svg" alt="" width="22" height="22"></span><span class="video__quote">Dou conta de mais aluno?</span></button></li>
+        <li><button class="video video--long" type="button" data-video="Leo Stronda" data-poster="assets/img/leo-app.webp" data-src=""><img class="video__img" src="assets/img/leo-app.webp" alt="" width="380" height="480" loading="lazy" draggable="false"><span class="video__who"><b>Leo Stronda</b> · <small>Atleta e treinador</small></span><span class="video__play"><img src="assets/icons/play.svg" alt="" width="22" height="22"></span><span class="video__quote">[Frase real do Leo sobre como a MetaFit organiza a consultoria dele. Ideal com um resultado concreto, em uma ou duas frases.]</span></button></li>
+        <li><button class="video" type="button" data-video="Nome, perfil" data-poster="assets/img/depoimento-2.webp" data-src=""><img class="video__img" src="assets/img/depoimento-2.webp" alt="" width="380" height="480" loading="lazy" draggable="false"><span class="video__who"><b>Nome, perfil</b> · <small>personal online</small></span><span class="video__play"><img src="assets/icons/play.svg" alt="" width="22" height="22"></span><span class="video__quote">Dá para parar de cobrar mesmo?</span></button></li>
+        <li><button class="video" type="button" data-video="Nome, perfil" data-poster="assets/img/depoimento-3.webp" data-src=""><img class="video__img" src="assets/img/depoimento-3.webp" alt="" width="380" height="480" loading="lazy" draggable="false"><span class="video__who"><b>Nome, perfil</b> · <small>personal online</small></span><span class="video__play"><img src="assets/icons/play.svg" alt="" width="22" height="22"></span><span class="video__quote">Mudar dá trabalho?</span></button></li>
+        <li><button class="video" type="button" data-video="Nome, perfil" data-poster="assets/img/depoimento-1.webp" data-src=""><img class="video__img" src="assets/img/depoimento-1.webp" alt="" width="380" height="480" loading="lazy" draggable="false"><span class="video__who"><b>Nome, perfil</b> · <small>personal online</small></span><span class="video__play"><img src="assets/icons/play.svg" alt="" width="22" height="22"></span><span class="video__quote">Dou conta de mais aluno?</span></button></li>
+        <li><button class="video" type="button" data-video="Nome, perfil" data-poster="assets/img/depoimento-2.webp" data-src=""><img class="video__img" src="assets/img/depoimento-2.webp" alt="" width="380" height="480" loading="lazy" draggable="false"><span class="video__who"><b>Nome, perfil</b> · <small>personal online</small></span><span class="video__play"><img src="assets/icons/play.svg" alt="" width="22" height="22"></span><span class="video__quote">Dá para parar de cobrar mesmo?</span></button></li>
+      </ul>
+    </section>
+
   </main>
+
+  <dialog class="modal" data-modal="video" aria-labelledby="modal-title" data-native-scroll>
+    <div class="modal__player" data-modal="player"></div>
+    <button class="modal__close" type="button" data-modal="close" aria-label="Fechar vídeo">×</button>
+    <p class="modal__title" id="modal-title">Depoimento de <span data-modal="who"></span></p>
+    <p class="modal__text" data-modal="empty">O vídeo deste depoimento ainda não foi enviado.</p>
+  </dialog>
 
 </body>
 </html>
