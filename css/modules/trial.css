@@ -1,0 +1,18 @@
+/* Seus 10 dias grátis */
+.trial__body { display: grid; gap: 16px; }
+.trial__days { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; list-style: none; padding: 0; }
+.trial__day { display: flex; flex-direction: column; justify-content: space-between; align-items: flex-start; gap: 32px; min-height: 240px; padding: 28px; }
+.trial__tag { padding: 6px 12px; border-radius: var(--r-full); background: #fff; font: 600 .75rem/1 var(--f-text); white-space: nowrap; }
+.trial__day:last-child .trial__tag { background: var(--c-brand); }
+.trial__day h3 { margin-bottom: 8px; font-size: 1.5rem; font-weight: 600; line-height: 1.15; letter-spacing: -.02em; }
+.trial__day div p { font-size: .9375rem; line-height: 1.45; color: var(--c-ink-2); }
+.fit { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.fit__card { padding: var(--s-card); border: 1px solid var(--c-line); border-radius: var(--r-card); }
+.fit__card h3 { margin-bottom: 14px; font-size: 1.375rem; font-weight: 600; line-height: 1.2; letter-spacing: -.02em; }
+.fit__card ul { display: grid; gap: 14px; }
+.fit__card li { display: flex; gap: 12px; line-height: 1.45; }
+.fit__card li img { flex: none; margin-top: 3px; }
+.fit__card--no li { color: var(--c-ink-2); }
+@media (max-width: 1080px) { .trial__days { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 700px) { .fit { grid-template-columns: 1fr; } }
+@media (max-width: 560px) { .trial__days { grid-template-columns: 1fr; } .trial__day { min-height: 0; gap: 24px; padding: 24px; } }

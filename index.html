@@ -27,6 +27,8 @@
   <link rel="stylesheet" href="css/modules/week.css">
   <link rel="stylesheet" href="css/modules/calculator.css">
   <link rel="stylesheet" href="css/modules/whatsapp.css">
+  <link rel="stylesheet" href="css/modules/trial.css">
+  <link rel="stylesheet" href="css/modules/features.css">
   <link rel="stylesheet" href="css/state/state.css">
 </head>
 <body>
@@ -211,6 +213,94 @@
             </ul>
           </div>
         </div>
+      </div>
+    </section>
+
+    <section class="l-section trial" id="teste" aria-labelledby="trial-title">
+      <div class="l-container l-stack">
+        <header class="section-head" data-reveal="head">
+          <p class="pill">Teste grátis</p>
+          <h2 class="title" data-split id="trial-title">Seus 10 dias grátis, dia a dia.</h2>
+          <p class="lead">Sem cartão de crédito. Se você vem de outra plataforma, a gente migra seus alunos.</p>
+        </header>
+        <div class="trial__body">
+          <ol class="trial__days" role="list">
+            <li class="card trial__day" data-reveal="card"><p class="trial__tag">Dias 1 e 2</p><div><h3>Cadastre e migre</h3><p>A gente traz seus alunos ou você importa uma planilha.</p></div></li>
+            <li class="card trial__day" data-reveal="card"><p class="trial__tag">Dias 1 e 2</p><div><h3>Configure a venda</h3><p>Plano, preço e link de pagamento por Pix ou cartão.</p></div></li>
+            <li class="card trial__day" data-reveal="card"><p class="trial__tag">Dia 2</p><div><h3>Entregue os planos</h3><p>Anamnese pelo app, treino e dieta com modelos prontos.</p></div></li>
+            <li class="card card--soft trial__day" data-reveal="card"><p class="trial__tag">Dias 3 a 10 · no automático</p><div><h3>Veja rodar sozinho</h3><p>Renovação, lembretes e acompanhamento, sem você cobrar.</p></div></li>
+          </ol>
+          <div class="fit">
+            <div class="fit__card" data-reveal="card"><h3>Feita para você se</h3><ul role="list">
+              <li><img src="assets/icons/check-verde.svg" alt="" width="18" height="18">Vende consultoria online de treino, dieta ou os dois</li>
+              <li><img src="assets/icons/check-verde.svg" alt="" width="18" height="18">Atende de 10 a centenas de alunos e quer parar de usar planilha</li>
+              <li><img src="assets/icons/check-verde.svg" alt="" width="18" height="18">Quer receber no automático e ter o aluno usando um app</li>
+            </ul></div>
+            <div class="fit__card fit__card--no" data-reveal="card"><h3>Talvez não seja agora se</h3><ul role="list">
+              <li><img src="assets/icons/x.svg" alt="" width="18" height="18">Você procura um sistema para academia ou estúdio</li>
+              <li><img src="assets/icons/x.svg" alt="" width="18" height="18">Você ainda não tem alunos pagantes</li>
+              <li><img src="assets/icons/x.svg" alt="" width="18" height="18">Você quer só um app de treino, sem cobrança nem dieta</li>
+            </ul></div>
+          </div>
+        </div>
+        <p class="l-center" data-reveal><a class="button" href="#planos"><span>Testar 10 dias grátis</span><span class="button__icon"><img src="assets/icons/seta.svg" alt="" width="16" height="16"></span></a></p>
+      </div>
+    </section>
+
+    <section class="l-section features" id="recursos" aria-labelledby="features-title">
+      <div class="l-container l-stack">
+        <header class="section-head" data-reveal="head">
+          <p class="pill">Recursos</p>
+          <h2 class="title" data-split id="features-title">Tudo o que a sua consultoria precisa para rodar sozinha.</h2>
+        </header>
+        <ul class="bento" role="list">
+          <li class="card feature" data-reveal="card">
+            <div class="window" aria-hidden="true">
+              <p class="window__title">Modelos de treino<small>Escolha, ajuste e envie para o aluno</small></p>
+              <ul class="rows" role="list"><li class="row"><span class="row__avatar row__avatar--brand">H</span><span class="row__text"><b>Hipertrofia</b><small>4 treinos · 18 alunos usando</small></span><span class="tag tag--brand">Usar</span></li><li class="row"><span class="row__avatar">E</span><span class="row__text"><b>Emagrecimento</b><small>3 treinos · 11 alunos usando</small></span><span class="tag tag--white">Usar</span></li><li class="row"><span class="row__avatar">M</span><span class="row__text"><b>Manutenção</b><small>3 treinos · 9 alunos usando</small></span><span class="tag tag--white">Usar</span></li></ul>
+            </div>
+            <p class="feature__float" aria-hidden="true"><i class="dot"></i>Vídeos</p>
+            <div class="feature__text"><h3>Treino e dieta</h3><p>Monte a partir de modelos prontos de hipertrofia, emagrecimento e manutenção.</p></div>
+          </li>
+          <li class="card feature" data-reveal="card">
+            <div class="window" aria-hidden="true">
+              <p class="window__title">Próximos passos</p>
+              <ul class="rows" role="list"><li class="row"><i class="dot"></i><span class="row__text"><b>Montar a dieta da Juliana</b><small>Anamnese respondida há 2 h</small></span><span class="tag tag--brand-soft">Funil</span></li><li class="row"><i class="dot dot--gray"></i><span class="row__text"><b>Responder o Rafael</b><small>Dúvida sobre o treino B</small></span></li><li class="row"><i class="dot dot--ok"></i><span class="row__text"><b>Renovação do Bruno</b><small>Lembrete sai amanhã, automático</small></span><span class="tag tag--ok">Etapas</span></li></ul>
+            </div>
+            <div class="feature__text"><h3>Kanban de alunos</h3><p>Veja em que etapa está cada aluno, do pagamento à entrega do plano.</p></div>
+          </li>
+          <li class="card feature" id="app-do-aluno" data-scroll-offset="110" data-reveal="card">
+            <div class="window" aria-hidden="true">
+              <p class="window__title window__title--split">Anamnese<span>7 de 9</span></p>
+              <span class="progress"><i></i></span>
+              <p class="window__question">Qual é o seu objetivo principal?</p>
+              <ul class="options" role="list"><li class="is-on"><img src="assets/icons/radio-on.svg" alt="" width="16" height="16">Ganhar massa</li><li><img src="assets/icons/radio-off.svg" alt="" width="16" height="16">Emagrecer</li><li><img src="assets/icons/radio-off.svg" alt="" width="16" height="16">Melhorar a performance</li></ul>
+            </div>
+            <div class="feature__text"><h3>Anamnese no app</h3><p>O aluno responde antes da primeira conversa. Você já chega sabendo o objetivo.</p></div>
+          </li>
+          <li class="card feature feature--wide" data-reveal="card">
+            <div class="feature__text">
+              <p class="tags"><span class="tag tag--brand-soft">MetaFit Pay</span><span class="tag tag--white-soft">Recorrência</span></p>
+              <h3>Cobrança automática</h3>
+              <p>Pix, Pix Automático e cartão, com renovação recorrente e lembrete para quem atrasa.</p>
+            </div>
+            <div class="window" aria-hidden="true">
+              <p class="window__title window__title--money">Cobranças de dezembro<b>R$ 9.250,00</b></p>
+              <ul class="rows" role="list"><li class="row"><span class="row__avatar">RS</span><span class="row__text"><b>Rafael Souza</b><small>Pix · vence amanhã</small></span><span class="tag tag--brand-soft"><i class="dot"></i>Lembrete enviado</span></li><li class="row"><span class="row__avatar">MC</span><span class="row__text"><b>Mariana Costa</b><small>Pix · pago em 05/12</small></span><span class="tag tag--ok"><i class="dot"></i>Pago</span></li><li class="row"><span class="row__avatar">BA</span><span class="row__text"><b>Bruno Alves</b><small>Cartão · pago em 10/12</small></span><span class="tag tag--ok"><i class="dot"></i>Pago</span></li><li class="row"><span class="row__avatar">AL</span><span class="row__text"><b>Ana Lima</b><small>Cartão · parcela 3 de 3</small></span><span class="tag tag--ok"><i class="dot"></i>Pago</span></li><li class="row"><span class="row__avatar">JP</span><span class="row__text"><b>Juliana Prado</b><small>Pix · pago em 14/12</small></span><span class="tag tag--ok"><i class="dot"></i>Pago</span></li></ul>
+            </div>
+          </li>
+          <li class="card feature feature--wa" data-reveal="card">
+            <div class="window" aria-hidden="true">
+              <p class="window__title">Mensagens automáticas</p>
+              <ul class="rows" role="list">
+              <li class="row"><span class="row__avatar">RS</span><span class="row__text"><b>Rafael</b><small>Parabéns pelo aniversário</small></span><span class="tag tag--ok">Enviada</span></li>
+              <li class="row"><span class="row__avatar">BA</span><span class="row__text"><b>Bruno</b><small>Lembrete do formulário</small></span><span class="tag tag--ok">Enviada</span></li>
+              <li class="row"><span class="row__avatar">AL</span><span class="row__text"><b>Ana</b><small>Aviso de renovação</small></span><span class="tag tag--ok">Enviada</span></li></ul>
+            </div>
+            <p class="tags feature__plan"><span class="tag tag--ink">Elite</span><span class="tag tag--white">Automação</span></p>
+            <div class="feature__text"><h3>WhatsApp no automático</h3><p>Parabéns, cobrança de formulário e mensagens prontas saem sozinhos.</p></div>
+          </li>
+        </ul>
       </div>
     </section>
 
