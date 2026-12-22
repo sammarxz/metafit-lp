@@ -2,9 +2,10 @@
 .cta { padding-block: 48px; }
 .cta__card { position: relative; min-height: 421px; padding: 64px; border-radius: var(--r-card); background: var(--c-ink); color: #fff; }
 .cta__decor, .cta__shade { position: absolute; inset: 0; overflow: hidden; border-radius: inherit; pointer-events: none; }
-.cta__glow, .cta__raio { position: absolute; max-width: none; }
+.cta__glow, .cta__raio { position: absolute; }
+.cta__glow { max-width: none; }
 .cta__glow--1 { right: -46px; top: 23px; }
-.cta__raio { right: 67px; top: -195px; }
+.cta__raio { right: 67px; top: -195px; width: 439px; height: 826px; } /* desenhado por js/modules/electric-path.js */
 .cta__glow--2 { right: -349px; top: -338px; mix-blend-mode: screen; }
 .cta__leo { position: absolute; right: 23px; bottom: 0; width: 539px; height: 639px; overflow: hidden; pointer-events: none; }
 .cta__leo img { width: 100.13%; max-width: none; }
