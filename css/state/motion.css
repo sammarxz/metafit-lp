@@ -53,10 +53,9 @@
   .has-js [data-reveal="head"].is-in small { animation-delay: .52s; }
 
   /* ---------- Telas do produto: as linhas chegam uma a uma ---------- */
-  .has-js [data-reveal].is-in :is(.row, .options li) { animation: in-row .8s var(--e-out) calc(var(--reveal-delay, 0s) + .3s + var(--n, 0) * 90ms) backwards; }
-  :is(.row, .options li):nth-child(2) { --n: 1; } :is(.row, .options li):nth-child(3) { --n: 2; } :is(.row, .options li):nth-child(4) { --n: 3; } :is(.row, .options li):nth-child(5) { --n: 4; }
-  .has-js [data-reveal].is-in .feature__float { animation: in-pop .7s var(--e-spring) calc(var(--reveal-delay, 0s) + .75s) backwards; }
-  .has-js [data-reveal].is-in .progress i { transform-origin: 0 50%; animation: grow-x 1.3s var(--e-in-out) calc(var(--reveal-delay, 0s) + .35s) backwards; }
+  .has-js [data-reveal].is-in :is(.row, .seq > *) { animation: in-row .8s var(--e-out) calc(var(--reveal-delay, 0s) + .3s + var(--n, 0) * 90ms) backwards; }
+  :is(.row, .seq > *):nth-child(2) { --n: 1; } :is(.row, .seq > *):nth-child(3) { --n: 2; } :is(.row, .seq > *):nth-child(4) { --n: 3; } :is(.row, .seq > *):nth-child(5) { --n: 4; }
+  .has-js [data-reveal].is-in .app__progress i { transform-origin: 0 50%; animation: grow-x 1.3s var(--e-in-out) calc(var(--reveal-delay, 0s) + .35s) backwards; }
   .has-js [data-reveal].is-in .wa__phone { animation: in-phone 1.4s var(--e-out) backwards; }
 
   /* ---------- Ligado à rolagem (--p e --o vêm de js/modules/scrub.js) ---------- */

@@ -49,3 +49,51 @@
 .app__pair p { padding: 1.2em; border-radius: 1.8em; background: var(--c-muted); }
 .app__pair img { width: 1.8em; margin-bottom: .5em; } .app__pair b { font-size: 1.7em; }
 .app__pair i { display: block; height: .5em; margin-top: .6em; border-radius: 1em; background: linear-gradient(90deg, var(--c-brand) var(--v), #e4e4e7 0); }
+
+/* Treino em andamento */
+.app__bar { display: flex; align-items: center; gap: .8em; margin-bottom: 1.2em; }
+.app__bar > img { width: 3em; padding: .7em; border-radius: 50%; background: var(--c-muted); }
+.app__bar > span { font-size: 1.6em; letter-spacing: -.01em; }
+.app__bar small { margin-left: auto; font-size: 1.2em; font-weight: 600; color: var(--c-brand-ink); }
+.app__exercise { margin-bottom: .8em; padding: 1.2em; border-radius: 2em; background: var(--c-muted); }
+.app__exercise.is-open { background: #fff; box-shadow: inset 0 0 0 1.5px var(--c-brand); }
+.app__exercise-head { display: flex; align-items: center; gap: 1em; }
+.app__exercise-head b { font-size: 1.4em; }
+.is-open .app__icon { background: var(--c-brand-soft); }
+.app__pill { margin-left: auto; padding: .5em 1em; border-radius: 99em; background: var(--c-brand); font-weight: 600; }
+.app__cols, .app__sets li { display: grid; grid-template-columns: 2.6em 1fr 4em 4em 2.6em; align-items: center; column-gap: .6em; }
+.app__cols { padding: 1.2em .6em .5em; color: var(--c-ink-2); }
+.app__cols span:nth-child(n + 3) { text-align: center; }
+.app__sets { display: grid; gap: .4em; }
+.app__sets li { padding: .6em; border-radius: 1.2em; }
+.app__sets .is-done { background: var(--c-ok-soft); }
+.app__sets b { font-size: 1.3em; } .app__sets span { font-size: 1.15em; color: var(--c-ink-2); }
+.app__sets em { padding: .35em 0; border: 1px solid var(--c-line); border-radius: .7em; background: #fff; font-size: 1.2em; font-style: normal; font-weight: 600; text-align: center; }
+.app__sets i { display: grid; place-items: center; width: 2.6em; height: 2.6em; border-radius: 50%; background: #d4d4d8; }
+.app__sets .is-done i { background: var(--c-ok-ink); } .app__sets i img { width: 1.3em; }
+.app__note { margin-top: .8em; padding: 1em 1.2em; border-radius: 1.4em; background: var(--c-brand-soft); }
+.app__note b { display: block; margin-bottom: .2em; color: var(--c-brand-ink); }
+
+/* Anamnese */
+.app__progress { height: .6em; border-radius: 1em; background: var(--c-muted); }
+.app__progress i { display: block; width: 78%; height: 100%; border-radius: inherit; background: var(--c-brand); }
+.app__question { margin: 1em 0 .8em; font-size: 2em; font-weight: 600; line-height: 1.2; letter-spacing: -.02em; }
+.app__options { display: grid; gap: .8em; }
+.app__options li { display: flex; align-items: center; gap: .7em; padding: 1em 1.1em; border-radius: 1.1em; background: var(--c-muted); font-size: 1.35em; line-height: 1.2; }
+.app__options .is-on { background: var(--c-brand-soft); box-shadow: inset 0 0 0 1.5px var(--c-brand); font-weight: 600; }
+.app__options img { width: 1.2em; }
+.app__button { margin-top: 1.2em; padding: 1em; border-radius: 99em; background: var(--c-brand); font-size: 1.4em; font-weight: 600; line-height: 1.2; text-align: center; }
+
+/* Conversa no WhatsApp */
+.phone__screen--zap { background: #f5f1ea url("../../assets/img/zap-fundo.svg") 0 0 / 232px; }
+.phone__screen--zap .app { padding: 0; font-family: var(--f-ios); }
+.phone__screen--zap .app__status { height: 4.8em; padding-inline: 2.6em; background: #f6f6f6; }
+.app__contact { display: flex; align-items: center; gap: .9em; padding: .6em 1.4em 1em; border-bottom: .5px solid #d5d3cf; background: #f6f6f6; }
+.app__contact span { flex: 1; } .app__contact b { font-size: 1.4em; }
+.app__contact img { width: 1.8em; } .app__contact img:first-child { width: 1em; } .app__contact img:nth-child(2) { width: 3.4em; }
+.app__messages { display: grid; gap: .9em; justify-items: start; padding: 1em 1.2em; }
+.app__messages li { position: relative; max-width: 82%; padding: .55em .8em 1.35em; border-radius: .9em; background: #fff; box-shadow: 0 1px .5px rgb(0 0 0 / .1); font-size: 1.3em; font-weight: 400; line-height: 1.35; }
+.app__messages time { position: absolute; right: .9em; bottom: .4em; font-size: .77em; color: #6b7175; }
+.app__messages .is-sent { justify-self: end; padding: .55em 5em .55em .8em; background: #d0fecf; }
+.app__messages .is-sent time { right: 2.6em; } .app__messages .is-sent img { position: absolute; right: .6em; bottom: .5em; width: 1.1em; }
+.app__messages .app__day { justify-self: center; padding: .4em 1.1em; font-size: 1.1em; font-weight: 600; }

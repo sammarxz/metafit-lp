@@ -36,12 +36,14 @@
   <link rel="stylesheet" href="css/modules/hero.css">
   <link rel="stylesheet" href="css/modules/rows.css">
   <link rel="stylesheet" href="css/modules/week.css">
+  <link rel="stylesheet" href="css/modules/phone.css">
   <link rel="stylesheet" href="css/modules/phones.css">
   <link rel="stylesheet" href="css/modules/app.css">
   <link rel="stylesheet" href="css/modules/calculator.css">
   <link rel="stylesheet" href="css/modules/whatsapp.css">
   <link rel="stylesheet" href="css/modules/trial.css">
   <link rel="stylesheet" href="css/modules/features.css">
+  <link rel="stylesheet" href="css/modules/panel.css">
   <link rel="stylesheet" href="css/modules/proof.css">
   <link rel="stylesheet" href="css/modules/pricing.css">
   <link rel="stylesheet" href="css/modules/faq.css">
@@ -52,6 +54,7 @@
   <link rel="stylesheet" href="css/state/motion.css">
 </head>
 <body>
+  <svg class="u-sprite" aria-hidden="true"><symbol id="i-ficha" viewBox="0 0 20 20"><path d="M5 4h10v13H5ZM8 2.500h4v3H8ZM8 9.500h4M8 13h4"/></symbol><symbol id="i-foto" viewBox="0 0 20 20"><path d="M2.500 6.500h3L7 4h6l1.500 2.500h3v9.500h-15Z"/><circle cx="10" cy="11" r="2.800"/></symbol><symbol id="i-dieta" viewBox="0 0 20 20"><path d="M6 3v14M3.500 3v3.500a2.500 2.500 0 0 0 5 0V3M14 17V3c-2 1-3 3.500-3 7h3"/></symbol><symbol id="i-treino" viewBox="0 0 20 20"><path d="M6 10h8M6 5.500v9M14 5.500v9M3 7.500v5M17 7.500v5"/></symbol><symbol id="i-saude" viewBox="0 0 20 20"><path d="M10 16.500C3 12 2.500 8 4 5.800 6 3.500 9 4.500 10 6.500c1-2 4-3 6-.7 1.500 2.200 1 6.200-6 10.700Z"/></symbol></svg>
   <div class="intro" data-module="intro" aria-hidden="true">
     <svg class="intro__logo" viewBox="0 0 97.2896 28.8" width="560" height="166">
       <path class="intro__tile" d="M0.137582 4.93702C0.137582 3.75002 1.09983 2.78777 2.28684 2.78777H16.0744C17.2614 2.78777 18.2237 3.75002 18.2237 4.93702V23.8113C18.2237 24.9983 17.2614 25.9605 16.0744 25.9605H2.28684C1.09983 25.9605 0.137582 24.9983 0.137582 23.8113V4.93702Z"/>
@@ -140,7 +143,7 @@
             <span class="week__icon"><img src="assets/img/3d-acompanhamento.webp" alt="" width="150" height="150" loading="lazy"></span>
             <p><b>Acompanhamento</b> O aluno some e você só descobre no cancelamento.</p>
             <div class="phones">
-              <div class="phones__device phones__device--back"><div class="phones__screen" role="img" aria-label="Tela inicial do app do aluno, com treino do dia, dieta e hidratação"><div class="app" aria-hidden="true">
+              <div class="phone phones__device phones__device--back"><div class="phone__screen" role="img" aria-label="Tela inicial do app do aluno, com treino do dia, dieta e hidratação"><div class="app" aria-hidden="true">
               <p class="app__status"><span>9:41</span><img src="assets/icons/status.svg" alt="" width="62" height="12"></p>
               <div class="app__hero"><p class="app__date">Seg · 27 jul<span class="app__chat"><img src="assets/icons/app-chat.svg" alt="" width="20" height="20"></span><span class="app__user">JB</span></p><b class="app__title">Bom dia, Julia</b><small>Treino, dieta e água em um só lugar.</small>
                 <p class="app__stats"><span><img src="assets/icons/app-fogo.svg" alt="" width="20" height="20"><span><b>10</b> semanas<small>Ofensiva</small></span></span><span><img src="assets/icons/app-lua.svg" alt="" width="20" height="20"><span><b>1</b> dia<small>Sem registro</small></span></span></p></div>
@@ -150,7 +153,7 @@
               <div class="app__workout"><p><span>Segunda</span><span>5 exercícios</span></p><b class="app__title">Quadríceps</b><small>18 séries · Protocolo 1</small></div>
               <div class="app__pair"><p><img src="assets/icons/app-dieta.svg" alt="" width="20" height="20"><small>Dieta · 67%</small><b>1.412</b><i style="--v: 67%"></i></p><p><img src="assets/icons/app-agua.svg" alt="" width="20" height="20"><small>Hidratação</small><b>1,5 L</b><i style="--v: 50%"></i></p></div>
               </div></div></div>
-              <div class="phones__device"><div class="phones__screen" role="img" aria-label="Histórico no app: calendário de julho com os 17 dias em que a aluna treinou"><div class="app" aria-hidden="true">
+              <div class="phone phones__device"><div class="phone__screen" role="img" aria-label="Histórico no app: calendário de julho com os 17 dias em que a aluna treinou"><div class="app" aria-hidden="true">
               <p class="app__status"><span>9:41</span><img src="assets/icons/status.svg" alt="" width="62" height="12"></p>
               <div class="app__hero"><p class="app__date">Seg · 27 jul<span class="app__chat"><img src="assets/icons/app-chat.svg" alt="" width="20" height="20"></span><span class="app__user">JB</span></p><b class="app__title">Meus treinos</b>
                 <p class="app__tabs"><span>Prescrições</span><span class="is-on">Histórico</span></p></div>
@@ -309,50 +312,60 @@
         </header>
         <ul class="bento" role="list">
           <li class="card feature" data-reveal="card">
-            <div class="window" aria-hidden="true">
-              <p class="window__title">Modelos de treino<small>Escolha, ajuste e envie para o aluno</small></p>
-              <ul class="rows" role="list"><li class="row"><span class="row__avatar row__avatar--brand">H</span><span class="row__text"><b>Hipertrofia</b><small>4 treinos · 18 alunos usando</small></span><span class="tag tag--brand">Usar</span></li><li class="row"><span class="row__avatar">E</span><span class="row__text"><b>Emagrecimento</b><small>3 treinos · 11 alunos usando</small></span><span class="tag tag--white">Usar</span></li><li class="row"><span class="row__avatar">M</span><span class="row__text"><b>Manutenção</b><small>3 treinos · 9 alunos usando</small></span><span class="tag tag--white">Usar</span></li></ul>
-            </div>
-            <p class="feature__float" aria-hidden="true"><i class="dot"></i>Vídeos</p>
             <div class="feature__text"><h3>Treino e dieta</h3><p>Monte a partir de modelos prontos de hipertrofia, emagrecimento e manutenção.</p></div>
+            <div class="feature__visual" aria-hidden="true">
+              <div class="phone feature__phone"><div class="phone__screen"><div class="app">
+                <p class="app__status"><span>9:41</span><img src="assets/icons/status.svg" alt="" width="62" height="12"></p>
+                <p class="app__bar"><img src="assets/icons/app-seta-esquerda.svg" alt="" width="20" height="20" loading="lazy"><span>Treino A · <b>Quadríceps</b></span></p>
+                <div class="app__exercise is-open"><p class="app__exercise-head"><span class="app__icon"><img src="assets/icons/app-halter.svg" alt="" width="20" height="20" loading="lazy"></span><span><b>Cadeira adutora</b><small>Quadríceps</small></span><span class="app__pill">Vídeo</span></p>
+                  <p class="app__cols"><span>Série</span><span>Anterior</span><span>Kg</span><span>Reps</span></p>
+                  <ol class="app__sets seq" role="list"><li class="is-done"><b>1</b><span>40 kg × 15</span><em>40</em><em>15</em><i><img src="assets/icons/check-branco.svg" alt="" width="12" height="12" loading="lazy"></i></li><li class="is-done"><b>2</b><span>40 kg × 15</span><em>40</em><em>15</em><i><img src="assets/icons/check-branco.svg" alt="" width="12" height="12" loading="lazy"></i></li><li><b>3</b><span>40 kg × 15</span><em>40</em><em>15</em><i><img src="assets/icons/check-branco.svg" alt="" width="12" height="12" loading="lazy"></i></li></ol>
+                  <p class="app__note"><b>Observação do treinador</b>Segure 1 segundo na contração e volte devagar.</p></div>
+                <div class="app__exercise"><p class="app__exercise-head"><span class="app__icon"><img src="assets/icons/app-halter.svg" alt="" width="20" height="20" loading="lazy"></span><span><b>Cadeira extensora</b><small>Quadríceps</small></span></p></div>
+              </div></div></div>
+            </div>
           </li>
           <li class="card feature" data-reveal="card">
-            <div class="window" aria-hidden="true">
-              <p class="window__title">Próximos passos</p>
-              <ul class="rows" role="list"><li class="row"><i class="dot"></i><span class="row__text"><b>Montar a dieta da Juliana</b><small>Anamnese respondida há 2 h</small></span><span class="tag tag--brand-soft">Funil</span></li><li class="row"><i class="dot dot--gray"></i><span class="row__text"><b>Responder o Rafael</b><small>Dúvida sobre o treino B</small></span></li><li class="row"><i class="dot dot--ok"></i><span class="row__text"><b>Renovação do Bruno</b><small>Lembrete sai amanhã, automático</small></span><span class="tag tag--ok">Etapas</span></li></ul>
-            </div>
             <div class="feature__text"><h3>Kanban de alunos</h3><p>Veja em que etapa está cada aluno, do pagamento à entrega do plano.</p></div>
+            <div class="feature__visual" aria-hidden="true">
+              <div class="panel board"><p class="panel__title">Etapas do aluno<small>Arraste os cards entre as etapas</small></p>
+                <div class="board__cols">
+                  <div class="board__col"><p class="board__stage"><i class="dot dot--gray"></i>Anamnese<span>3</span></p><ul class="board__list seq" role="list"><li class="board__card"><p class="board__who"><span>LM</span><b>Larissa</b><small>Emagrecimento</small></p><p class="board__steps"><span class="is-done"><svg><use href="#i-ficha"/></svg></span><span class="is-done"><svg><use href="#i-foto"/></svg></span><span><svg><use href="#i-dieta"/></svg></span><span><svg><use href="#i-treino"/></svg></span><span><svg><use href="#i-saude"/></svg></span></p><p class="board__actions"><span>Chat</span><span>WhatsApp</span></p></li><li class="board__card"><p class="board__who"><span>MF</span><b>Maykon</b><small>Emagrecimento</small></p><p class="board__steps"><span><svg><use href="#i-ficha"/></svg></span><span><svg><use href="#i-foto"/></svg></span><span><svg><use href="#i-dieta"/></svg></span><span><svg><use href="#i-treino"/></svg></span><span><svg><use href="#i-saude"/></svg></span></p><p class="board__actions"><span>Chat</span><span>WhatsApp</span></p></li><li class="board__card"><p class="board__who"><span>RD</span><b>Rafael</b><small>Emagrecimento</small></p><p class="board__steps"><span class="is-done"><svg><use href="#i-ficha"/></svg></span><span><svg><use href="#i-foto"/></svg></span><span><svg><use href="#i-dieta"/></svg></span><span><svg><use href="#i-treino"/></svg></span><span><svg><use href="#i-saude"/></svg></span></p><p class="board__actions"><span>Chat</span><span>WhatsApp</span></p></li></ul></div>
+                  <div class="board__col"><p class="board__stage"><i class="dot"></i>Plano em criação<span>5</span></p><ul class="board__list seq" role="list"><li class="board__card is-dragged"><p class="board__who"><span>RC</span><b>Renan</b><small>Emagrecimento</small></p><p class="board__steps"><span class="is-done"><svg><use href="#i-ficha"/></svg></span><span class="is-done"><svg><use href="#i-foto"/></svg></span><span class="is-done"><svg><use href="#i-dieta"/></svg></span><span class="is-done"><svg><use href="#i-treino"/></svg></span><span><svg><use href="#i-saude"/></svg></span></p><p class="board__actions"><span>Chat</span><span>WhatsApp</span></p></li><li class="board__card"><p class="board__who"><span>BT</span><b>Bianca</b><small>Emagrecimento</small></p><p class="board__steps"><span class="is-done"><svg><use href="#i-ficha"/></svg></span><span class="is-done"><svg><use href="#i-foto"/></svg></span><span class="is-done"><svg><use href="#i-dieta"/></svg></span><span><svg><use href="#i-treino"/></svg></span><span><svg><use href="#i-saude"/></svg></span></p><p class="board__actions"><span>Chat</span><span>WhatsApp</span></p></li><li class="board__card"><p class="board__who"><span>CR</span><b>Camila</b><small>Emagrecimento</small></p><p class="board__steps"><span class="is-done"><svg><use href="#i-ficha"/></svg></span><span class="is-done"><svg><use href="#i-foto"/></svg></span><span class="is-done"><svg><use href="#i-dieta"/></svg></span><span class="is-done"><svg><use href="#i-treino"/></svg></span><span><svg><use href="#i-saude"/></svg></span></p><p class="board__actions"><span>Chat</span><span>WhatsApp</span></p></li></ul></div>
+                </div></div>
+            </div>
           </li>
           <li class="card feature" id="app-do-aluno" data-scroll-offset="110" data-reveal="card">
-            <div class="window" aria-hidden="true">
-              <p class="window__title window__title--split">Anamnese<span>7 de 9</span></p>
-              <span class="progress"><i></i></span>
-              <p class="window__question">Qual é o seu objetivo principal?</p>
-              <ul class="options" role="list"><li class="is-on"><img src="assets/icons/radio-on.svg" alt="" width="16" height="16">Ganhar massa</li><li><img src="assets/icons/radio-off.svg" alt="" width="16" height="16">Emagrecer</li><li><img src="assets/icons/radio-off.svg" alt="" width="16" height="16">Melhorar a performance</li></ul>
-            </div>
             <div class="feature__text"><h3>Anamnese no app</h3><p>O aluno responde antes da primeira conversa. Você já chega sabendo o objetivo.</p></div>
+            <div class="feature__visual" aria-hidden="true">
+              <div class="phone feature__phone"><div class="phone__screen"><div class="app">
+                <p class="app__status"><span>9:41</span><img src="assets/icons/status.svg" alt="" width="62" height="12"></p>
+                <p class="app__bar"><img src="assets/icons/app-seta-esquerda.svg" alt="" width="20" height="20" loading="lazy"><span><b>Anamnese</b></span><small>7 de 9</small></p>
+                <p class="app__progress"><i></i></p>
+                <p class="app__question">Qual é o seu objetivo principal?</p>
+                <ul class="app__options seq" role="list"><li class="is-on"><img src="assets/icons/radio-on.svg" alt="" width="16" height="16" loading="lazy">Ganhar massa</li><li><img src="assets/icons/radio-off.svg" alt="" width="16" height="16" loading="lazy">Emagrecer</li><li><img src="assets/icons/radio-off.svg" alt="" width="16" height="16" loading="lazy">Melhorar a performance</li><li><img src="assets/icons/radio-off.svg" alt="" width="16" height="16" loading="lazy">Voltar a treinar</li></ul>
+                <p class="app__button">Continuar</p>
+              </div></div></div>
+            </div>
           </li>
           <li class="card feature feature--wide" data-reveal="card">
-            <div class="feature__text">
-              <p class="tags"><span class="tag tag--brand-soft">MetaFit Pay</span><span class="tag tag--white-soft">Recorrência</span></p>
-              <h3>Cobrança automática</h3>
-              <p>Pix, Pix Automático e cartão, com renovação recorrente e lembrete para quem atrasa.</p>
-            </div>
-            <div class="window" aria-hidden="true">
-              <p class="window__title window__title--money">Cobranças de dezembro<b>R$ 9.250,00</b></p>
-              <ul class="rows" role="list"><li class="row"><span class="row__avatar">RS</span><span class="row__text"><b>Rafael Souza</b><small>Pix · vence amanhã</small></span><span class="tag tag--brand-soft"><i class="dot"></i>Lembrete enviado</span></li><li class="row"><span class="row__avatar">MC</span><span class="row__text"><b>Mariana Costa</b><small>Pix · pago em 05/12</small></span><span class="tag tag--ok"><i class="dot"></i>Pago</span></li><li class="row"><span class="row__avatar">BA</span><span class="row__text"><b>Bruno Alves</b><small>Cartão · pago em 10/12</small></span><span class="tag tag--ok"><i class="dot"></i>Pago</span></li><li class="row"><span class="row__avatar">AL</span><span class="row__text"><b>Ana Lima</b><small>Cartão · parcela 3 de 3</small></span><span class="tag tag--ok"><i class="dot"></i>Pago</span></li><li class="row"><span class="row__avatar">JP</span><span class="row__text"><b>Juliana Prado</b><small>Pix · pago em 14/12</small></span><span class="tag tag--ok"><i class="dot"></i>Pago</span></li></ul>
+            <div class="feature__text"><p class="tags"><span class="tag tag--brand-soft">MetaFit Pay</span><span class="tag tag--white-soft">Recorrência</span></p><h3>Cobrança automática</h3><p>Pix, Pix Automático e cartão, com renovação recorrente e lembrete para quem atrasa.</p></div>
+            <div class="feature__visual" aria-hidden="true">
+              <div class="panel finance"><p class="panel__title">Financeiro<small>Recebimentos e saques</small></p>
+                <div class="finance__stats"><p class="is-main"><small>Saldo disponível</small><b>R$ 8.430,70</b><span>Pronto para saque</span></p><p><small>Saldo pendente</small><b>R$ 2.435,66</b><span>Em até 30 dias</span></p></div>
+                <p class="finance__tabs"><span class="is-on">Transações</span><span>A receber</span><span>Saques</span></p>
+                <ul class="finance__list seq" role="list"><li><time>15/12</time><p><b>Ana Lima</b><small>Cartão · 3x</small></p><span class="tag tag--ok"><i class="dot"></i>Pago</span><b>R$ 297,00</b></li><li><time>14/12</time><p><b>Rafael Souza</b><small>Lembrete enviado</small></p><span class="tag tag--brand-soft"><i class="dot"></i>Pendente</span><b>R$ 189,00</b></li><li><time>14/12</time><p><b>Juliana Prado</b><small>Pix Automático</small></p><span class="tag tag--ok"><i class="dot"></i>Pago</span><b>R$ 189,00</b></li><li><time>10/12</time><p><b>Bruno Alves</b><small>Cartão · recorrente</small></p><span class="tag tag--ok"><i class="dot"></i>Pago</span><b>R$ 179,00</b></li></ul></div>
             </div>
           </li>
-          <li class="card feature feature--wa" data-reveal="card">
-            <div class="window" aria-hidden="true">
-              <p class="window__title">Mensagens automáticas</p>
-              <ul class="rows" role="list">
-              <li class="row"><span class="row__avatar">RS</span><span class="row__text"><b>Rafael</b><small>Parabéns pelo aniversário</small></span><span class="tag tag--ok">Enviada</span></li>
-              <li class="row"><span class="row__avatar">BA</span><span class="row__text"><b>Bruno</b><small>Lembrete do formulário</small></span><span class="tag tag--ok">Enviada</span></li>
-              <li class="row"><span class="row__avatar">AL</span><span class="row__text"><b>Ana</b><small>Aviso de renovação</small></span><span class="tag tag--ok">Enviada</span></li></ul>
+          <li class="card feature feature--short" data-reveal="card">
+            <div class="feature__text"><p class="tags"><span class="tag tag--ink">Elite</span><span class="tag tag--white-soft">Automação</span></p><h3>WhatsApp no automático</h3><p>Parabéns, cobrança de formulário e mensagens prontas saem sozinhos.</p></div>
+            <div class="feature__visual" aria-hidden="true">
+              <div class="phone feature__phone"><div class="phone__screen phone__screen--zap"><div class="app">
+                <p class="app__status"><span>9:41</span><img src="assets/icons/status.svg" alt="" width="62" height="12"></p>
+                <p class="app__contact"><img src="assets/icons/voltar.svg" alt="" width="20" height="20" loading="lazy"><img src="assets/icons/zap-contato.svg" alt="" width="34" height="34" loading="lazy"><span><b>Meu Personal</b><small>online</small></span><img src="assets/icons/video.svg" alt="" width="20" height="20" loading="lazy"><img src="assets/icons/ligar.svg" alt="" width="20" height="20" loading="lazy"></p>
+                <ol class="app__messages seq" role="list"><li class="app__day">Hoje</li><li>Oi, Rafael! Faltou responder o formulário da semana. Leva dois minutos.<time>09:00</time></li><li class="is-sent">Respondido! 💪<time>09:12</time><img src="assets/icons/lida.svg" alt="" width="20" height="20" loading="lazy"></li><li>Sua consultoria renova amanhã. O link do Pix já está no app.<time>18:00</time></li></ol>
+              </div></div></div>
             </div>
-            <p class="tags feature__plan"><span class="tag tag--ink">Elite</span><span class="tag tag--white">Automação</span></p>
-            <div class="feature__text"><h3>WhatsApp no automático</h3><p>Parabéns, cobrança de formulário e mensagens prontas saem sozinhos.</p></div>
           </li>
         </ul>
       </div>

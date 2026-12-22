@@ -1,0 +1,4 @@
+/* Moldura do celular; a tela mede o próprio tamanho para o conteúdo escalar junto */
+.phone { position: relative; padding: 8px; border-radius: 52px; background: var(--c-ink); }
+.phone__screen { container-type: inline-size; aspect-ratio: 284 / 616; border-radius: 44px; overflow: hidden; background: #fff; }
+.phone::after { content: ""; position: absolute; left: 50%; top: 16px; width: 27%; height: 22px; margin-left: -13.5%; border-radius: 11px; background: var(--c-ink); }
