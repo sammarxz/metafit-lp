@@ -1,0 +1,13 @@
+/* ==========================================================================
+   Layout (SMACSS: l-)
+   ========================================================================== */
+.l-container {
+  width: 100%;
+  max-width: calc(var(--w-content) + var(--s-gutter) * 2);
+  margin-inline: auto;
+  padding-inline: var(--s-gutter);
+}
+.l-section { position: relative; padding-block: var(--s-section); }
+.l-stack { display: grid; gap: var(--s-gap); }
+.l-stack > *, .l-section { min-width: 0; }
+.l-center { display: flex; justify-content: center; }
