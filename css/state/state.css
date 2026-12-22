@@ -2,3 +2,12 @@
    State (SMACSS: is-/has-) — estados globais trocados pelo JS
    ========================================================================== */
 .is-locked, .is-locked body { overflow: hidden; }
+
+/* Alto contraste: o sistema apaga fundos e sombras; aqui voltam as bordas e os estados */
+@media (forced-colors: active) {
+  .icon { forced-color-adjust: auto; }
+  .button { border-width: 1px; }
+  .card, .phone, .wa__phone { outline: 1px solid; outline-offset: -1px; }
+  .range { forced-color-adjust: none; }
+  .toggle :checked + span { forced-color-adjust: none; background: Highlight; color: HighlightText; }
+}
