@@ -1,0 +1,3 @@
+/* Card — superfície usada nos blocos da página */
+.card { border-radius: var(--r-card); background: var(--c-muted); padding: var(--s-card); }
+.card--soft { background: var(--c-brand-soft); }

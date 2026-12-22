@@ -1,0 +1,4 @@
+/* Ponto colorido de status */
+.dot { display: inline-block; flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--c-brand); }
+.dot--ok { background: var(--c-ok-ink); }
+.dot--gray { background: var(--c-ink-3); }
