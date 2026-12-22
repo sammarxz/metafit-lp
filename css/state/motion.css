@@ -62,7 +62,8 @@
   /* ---------- Ligado à rolagem (--p e --o vêm de js/modules/scrub.js) ---------- */
   .has-js .week__manifesto .word { opacity: calc(.13 + var(--o, 0) * .87); }
   .has-js .week__manifesto .thumb { opacity: var(--o, 0); transform: scale(calc(.4 + var(--o, 0) * .6)) rotate(calc((1 - var(--o, 0)) * -14deg)); }
-  .has-js .mini-phone { transform: translateY(calc((1 - var(--p, 0)) * 130px)); }
+  .has-js .phones__device { transform: translateY(calc((1 - var(--p, 0)) * 130px)); }
+  .has-js .phones__device--back { transform: translateY(calc((1 - var(--p, 0)) * 230px)); }
   .has-js .cta__leo img { transform: translateY(calc((1 - var(--p, 0)) * 24%)); }
   .has-js .cta__raio { transform: translate(calc((1 - var(--p, 0)) * 90px), calc((1 - var(--p, 0)) * -120px)); opacity: var(--p, 0); }
   .has-js .footer__word .char { display: inline-block; text-indent: 0; transform: translateY(calc((1 - var(--p, 0)) * (45% + var(--i) * 13%))); }

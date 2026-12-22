@@ -1,30 +1,32 @@
 /* WhatsApp no automático */
 .wa .title { max-width: 660px; }
 .wa__stage { position: relative; display: grid; gap: 24px; }
-.wa__crop { height: 552px; overflow: hidden; padding: 24px 24px 0; border-radius: var(--r-card); background: var(--c-muted); }
+.wa__crop { height: 624px; overflow: hidden; padding: 24px 24px 0; border-radius: var(--r-card); background: var(--c-muted); }
 .wa__phone { width: 320px; height: 640px; margin-inline: auto; padding: 8px; border-radius: 52px; background: var(--c-ink); }
-.wa__screen { height: 624px; border-radius: 44px; overflow: hidden; background: #f8f8f8; font-family: var(--f-ios); color: #0a0a0a; }
-.wa__top { height: 110px; padding-top: 18px; border-bottom: .5px solid #d8d8d8; }
+.wa__screen { height: 624px; border-radius: 44px; overflow: hidden; background: #f5f1ea url("../../assets/img/zap-fundo.svg") 0 0 / 232px; font-family: var(--f-ios); color: #0a0a0a; }
+.wa__top { height: 110px; padding-top: 18px; border-bottom: .5px solid #d5d3cf; background: #f6f6f6; }
 .wa__status { position: relative; display: flex; align-items: center; justify-content: space-between; height: 32px; padding: 0 22px 0 28px; font-size: .84375rem; font-weight: 600; line-height: 1; }
 .wa__status i { position: absolute; left: 110px; top: 2px; width: 84px; height: 24px; border-radius: 12px; background: var(--c-ink); }
 .wa__contact { display: flex; align-items: center; gap: 9px; height: 34px; margin-top: 12px; padding: 0 16px 0 10px; }
 .wa__contact p { flex: 1; display: grid; line-height: 1.2; }
-.wa__contact b { font-size: .875rem; letter-spacing: -.01em; }
+.wa__contact b { font-size: .9375rem; letter-spacing: -.01em; }
 .wa__contact small { font-size: .6875rem; color: #6b7175; }
-.wa__avatar { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: var(--c-brand-soft); color: var(--c-brand-ink); font: 700 .75rem/1 var(--f-text); }
-.wa__contact img + img { margin-left: 6px; }
+.wa__contact .wa__avatar { margin-left: 4px; }
+.wa__contact p ~ img + img { margin-left: 8px; }
 .wa__list { display: grid; align-content: start; gap: 12px; padding: 10px 14px 0 18px; list-style: none; }
-.wa__day { justify-self: center; padding: 6px 12px; border-radius: 8px; background: var(--c-muted); color: #6b7175; font-size: .65625rem; font-weight: 500; line-height: 11px; }
+.wa__day { justify-self: center; padding: 6px 14px; border-radius: 10px; background: #fcfbf9; box-shadow: 0 .5px 1px rgb(0 0 0 / .12); color: #0a0a0a; font-size: .6875rem; font-weight: 600; line-height: 11px; }
 /* Alturas fixas: o centro de cada mensagem casa com a linha pontilhada */
 .msg { display: flex; align-items: center; height: 97px; }
 .msg--sent { height: 49px; justify-content: flex-end; }
-.msg__bubble { position: relative; width: 222px; padding: 7px 11px; border-radius: 14px; background: #fff; font-size: .8125rem; line-height: 18px; letter-spacing: -.02em; }
-.msg--sent .msg__bubble { width: auto; padding-right: 64px; background: #d9fdd3; white-space: nowrap; }
+.msg__bubble { position: relative; width: 222px; padding: 7px 11px; border-radius: 12px; background: #fff; box-shadow: 0 1px .5px rgb(0 0 0 / .1); font-size: .8125rem; line-height: 18px; letter-spacing: -.02em; }
+.msg--sent .msg__bubble { width: auto; padding-right: 64px; background: #d0fecf; white-space: nowrap; }
 .msg time { position: absolute; right: 10px; bottom: 5px; font-size: .625rem; line-height: 12px; letter-spacing: 0; color: #6b7175; }
 .msg--sent time { right: 26px; }
 .msg__tail { position: absolute; left: -7px; bottom: 0; }
 .msg--sent .msg__tail { left: auto; right: -7px; }
 .msg__read { position: absolute; right: 8px; bottom: 6px; }
+.wa__composer { display: flex; align-items: center; gap: 12px; height: 84px; margin-top: 8px; padding: 0 14px 38px 12px; border-top: .5px solid #d5d3cf; background: #f6f6f6; }
+.wa__input { flex: 1; display: flex; align-items: center; justify-content: flex-end; height: 30px; padding-right: 9px; border: .5px solid #cfcfcf; border-radius: 15px; background: #fff; }
 
 .wa__triggers { display: grid; gap: 12px; list-style: none; padding: 0; }
 .wa__trigger { display: flex; align-items: center; gap: 12px; height: 64px; padding: 12px 16px 12px 12px; border-radius: 24px; background: var(--c-muted); }
@@ -46,7 +48,7 @@
 .msg { transform-origin: 0 100%; } .msg--sent { transform-origin: 100% 100%; }
 
 @media (min-width: 1200px) {
-  .wa__stage { display: block; height: 552px; overflow: hidden; }
+  .wa__stage { display: block; height: 596px; overflow: hidden; }
   .wa__stage::before { content: ""; position: absolute; inset: 116px 0 0; border-radius: var(--r-card); background: var(--c-muted); }
   .wa__crop { position: absolute; left: 370px; top: 0; width: 420px; padding: 0 50px; background: none; border-radius: 0; }
   .wa__phone { box-shadow: 0 20px 50px rgb(23 23 26 / .16); }

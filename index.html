@@ -36,6 +36,8 @@
   <link rel="stylesheet" href="css/modules/hero.css">
   <link rel="stylesheet" href="css/modules/rows.css">
   <link rel="stylesheet" href="css/modules/week.css">
+  <link rel="stylesheet" href="css/modules/phones.css">
+  <link rel="stylesheet" href="css/modules/app.css">
   <link rel="stylesheet" href="css/modules/calculator.css">
   <link rel="stylesheet" href="css/modules/whatsapp.css">
   <link rel="stylesheet" href="css/modules/trial.css">
@@ -137,15 +139,29 @@
           <li class="card week__card week__card--wide" data-scrub="1,0.92" data-reveal="card">
             <span class="week__icon"><img src="assets/img/3d-acompanhamento.webp" alt="" width="150" height="150" loading="lazy"></span>
             <p><b>Acompanhamento</b> O aluno some e você só descobre no cancelamento.</p>
-            <div class="mini-phone" aria-hidden="true"><div class="mini-phone__screen">
-              <div class="mini-phone__status"><span>9:41</span><i></i><b></b></div>
-              <p class="mini-phone__title">Mensagens automáticas</p>
-              <ul class="rows" role="list">
-              <li class="row"><span class="row__avatar">RS</span><span class="row__text"><b>Rafael</b><small>Parabéns pelo aniversário</small></span><span class="tag tag--ok">Enviada</span></li>
-              <li class="row"><span class="row__avatar">BA</span><span class="row__text"><b>Bruno</b><small>Lembrete do formulário</small></span><span class="tag tag--ok">Enviada</span></li>
-              <li class="row"><span class="row__avatar">AL</span><span class="row__text"><b>Ana</b><small>Aviso de renovação</small></span><span class="tag tag--ok">Enviada</span></li>
-              </ul>
-            </div></div>
+            <div class="phones">
+              <div class="phones__device phones__device--back"><div class="phones__screen" role="img" aria-label="Tela inicial do app do aluno, com treino do dia, dieta e hidratação"><div class="app" aria-hidden="true">
+              <p class="app__status"><span>9:41</span><img src="assets/icons/status.svg" alt="" width="62" height="12"></p>
+              <div class="app__hero"><p class="app__date">Seg · 27 jul<span class="app__chat"><img src="assets/icons/app-chat.svg" alt="" width="20" height="20"></span><span class="app__user">JB</span></p><b class="app__title">Bom dia, Julia</b><small>Treino, dieta e água em um só lugar.</small>
+                <p class="app__stats"><span><img src="assets/icons/app-fogo.svg" alt="" width="20" height="20"><span><b>10</b> semanas<small>Ofensiva</small></span></span><span><img src="assets/icons/app-lua.svg" alt="" width="20" height="20"><span><b>1</b> dia<small>Sem registro</small></span></span></p></div>
+              <p class="app__label">A preencher</p>
+              <p class="app__todo"><span class="app__icon"><img src="assets/icons/formulario.svg" alt="" width="18" height="18"></span><span><b>Anamnese pendente</b><small>34 perguntas · 10 min</small></span><img src="assets/icons/app-seta-direita.svg" alt="" width="20" height="20"></p>
+              <p class="app__label">Treino de hoje</p>
+              <div class="app__workout"><p><span>Segunda</span><span>5 exercícios</span></p><b class="app__title">Quadríceps</b><small>18 séries · Protocolo 1</small></div>
+              <div class="app__pair"><p><img src="assets/icons/app-dieta.svg" alt="" width="20" height="20"><small>Dieta · 67%</small><b>1.412</b><i style="--v: 67%"></i></p><p><img src="assets/icons/app-agua.svg" alt="" width="20" height="20"><small>Hidratação</small><b>1,5 L</b><i style="--v: 50%"></i></p></div>
+              </div></div></div>
+              <div class="phones__device"><div class="phones__screen" role="img" aria-label="Histórico no app: calendário de julho com os 17 dias em que a aluna treinou"><div class="app" aria-hidden="true">
+              <p class="app__status"><span>9:41</span><img src="assets/icons/status.svg" alt="" width="62" height="12"></p>
+              <div class="app__hero"><p class="app__date">Seg · 27 jul<span class="app__chat"><img src="assets/icons/app-chat.svg" alt="" width="20" height="20"></span><span class="app__user">JB</span></p><b class="app__title">Meus treinos</b>
+                <p class="app__tabs"><span>Prescrições</span><span class="is-on">Histórico</span></p></div>
+              <div class="app__calendar">
+                <p class="app__month"><img src="assets/icons/app-seta-esquerda.svg" alt="" width="20" height="20"><span><b>Julho 2026</b><small>17 treinos · 60,7 mil kg</small></span></p>
+                <p class="app__week"><span>D</span><span>S</span><span>T</span><span>Q</span><span>Q</span><span>S</span><span>S</span></p>
+                <p class="app__days"><i class="is-done">1</i><i class="is-done">2</i><i class="is-done">3</i><i>4</i><i>5</i><i class="is-done">6</i><i class="is-done">7</i><i class="is-done">8</i><i class="is-done">9</i><i>10</i><i>11</i><i>12</i><i class="is-done">13</i><i class="is-done">14</i><i class="is-done">15</i><i class="is-done">16</i><i class="is-done">17</i><i>18</i><i>19</i><i class="is-done">20</i><i>21</i><i class="is-done">22</i><i class="is-done">23</i><i class="is-done">24</i><i>25</i><i class="is-done">26</i><i class="is-today">27</i><i>28</i><i>29</i><i>30</i><i>31</i></p>
+                <p class="app__legend"><i class="dot"></i>Treino feito<i class="dot"></i>Sem treino</p>
+              </div>
+              </div></div></div>
+            </div>
           </li>
         </ul>
         <p class="week__closing" data-reveal="head" data-split>A MetaFit nasceu para devolver esse tempo, com cobrança, entrega e acompanhamento no automático.</p>
@@ -222,7 +238,7 @@
               <div class="wa__status" aria-hidden="true"><span>9:41</span><i></i><img src="assets/icons/status.svg" alt="" width="62" height="12"></div>
               <div class="wa__contact">
                 <img src="assets/icons/voltar.svg" alt="" width="11" height="20">
-                <span class="wa__avatar" aria-hidden="true">MP</span>
+                <img class="wa__avatar" src="assets/icons/zap-contato.svg" alt="" width="34" height="34">
                 <p><b>Meu Personal</b><small data-chat="status">online</small></p>
                 <img src="assets/icons/video.svg" alt="" width="23" height="16"><img src="assets/icons/ligar.svg" alt="" width="18" height="18">
               </div>
@@ -234,6 +250,11 @@
               <li class="msg msg--sent" data-step="3"><p class="msg__bubble">Obrigada!! Já respondo 😊<time>09:12</time><img class="msg__read" src="assets/icons/lida.svg" alt="Lida" width="15" height="9"><img class="msg__tail" src="assets/icons/ponta-enviada.svg" alt="" width="14" height="14"></p></li>
               <li class="msg" data-step="4"><p class="msg__bubble">Boa, Carol! Você fez 4 de 5 treinos esta semana. Falta um para fechar 100%.<time>18:00</time><img class="msg__tail" src="assets/icons/ponta-recebida.svg" alt="" width="14" height="14"></p></li>
             </ol>
+            <div class="wa__composer" aria-hidden="true">
+              <img src="assets/icons/zap-anexar.svg" alt="" width="20" height="20">
+              <span class="wa__input"><img src="assets/icons/zap-figurinha.svg" alt="" width="16" height="16"></span>
+              <img src="assets/icons/zap-camera.svg" alt="" width="20" height="18"><img src="assets/icons/zap-microfone.svg" alt="" width="14" height="19">
+            </div>
           </div></div></div>
           <div class="wa__panel">
             <p class="tags"><span class="tag tag--ink">Elite</span><span class="tag tag--muted">Automação</span></p>

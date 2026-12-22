@@ -1,0 +1,51 @@
+/* Telas do app do aluno. 1em = 10px num celular de 284px; tudo escala com a largura da tela */
+.app { padding: 0 1.2em; font: 500 calc(100cqw / 28.4)/1.3 var(--f-text); color: var(--c-ink); }
+.app b { font-weight: 600; }
+.app small { display: block; font-size: 1.1em; color: var(--c-ink-2); }
+.app__status { display: flex; align-items: center; justify-content: space-between; height: 4.4em; padding: .6em 1.2em 0 1.4em; }
+.app__status span { font-size: 1.35em; font-weight: 600; }
+.app__status img { width: 5.4em; }
+.app__title { display: block; font-size: 2.1em; line-height: 1.15; letter-spacing: -.02em; }
+
+.app__hero { padding: 1.4em; border-radius: 2.2em; background: var(--c-ink); color: #fff; }
+.app__hero small { margin-top: .3em; color: #a1a1aa; }
+.app__date { display: flex; align-items: center; gap: .6em; margin-bottom: .6em; color: #a1a1aa; }
+.app__date::first-line { font-size: 1.1em; }
+.app__chat, .app__user { display: grid; place-items: center; width: 2.8em; height: 2.8em; border-radius: 50%; background: rgb(255 255 255 / .1); }
+.app__chat { margin-left: auto; } .app__chat img { width: 1.5em; }
+.app__user { background: var(--c-brand); color: var(--c-ink); font-weight: 700; }
+.app__tabs { display: grid; grid-template-columns: 1fr 1fr; margin-top: 1.4em; padding: .4em; border-radius: 99em; background: rgb(255 255 255 / .1); text-align: center; }
+.app__tabs span { padding: .75em 0; border-radius: 99em; font-size: 1.2em; line-height: 1.2; color: #d4d4d8; }
+.app__tabs .is-on { background: var(--c-brand); color: var(--c-ink); font-weight: 600; }
+.app__stats { display: grid; grid-template-columns: 1fr 1fr; gap: .8em; margin-top: 1.2em; }
+.app__stats > span { display: flex; align-items: center; gap: .7em; padding: .9em; border-radius: 1.4em; background: rgb(255 255 255 / .1); }
+.app__stats img { width: 1.8em; }
+.app__stats b { font-size: 1.3em; } .app__stats small { margin: 0; font-size: .95em; }
+
+.app__calendar { margin-top: 1.2em; padding: 1.4em 1.2em; border-radius: 2.2em; background: var(--c-muted); }
+.app__month { position: relative; text-align: center; }
+.app__month > img { position: absolute; left: 0; top: .2em; width: 3em; padding: .7em; border-radius: 50%; background: #fff; }
+.app__month b { font-size: 1.5em; }
+.app__week, .app__days { display: grid; grid-template-columns: repeat(7, 1fr); justify-items: center; text-align: center; }
+.app__week { margin: 1.2em 0 .6em; color: var(--c-ink-3); }
+.app__days { row-gap: .7em; }
+.app__days i { display: grid; place-items: center; width: 2.33em; height: 2.33em; border-radius: .75em; font-size: 1.2em; font-style: normal; color: var(--c-ink-3); }
+.app__days i:first-child { grid-column: 4; } /* 1º de julho de 2026 cai na quarta */
+.app__days .is-done { background: var(--c-brand); color: var(--c-ink); font-weight: 600; }
+.app__days .is-today { box-shadow: inset 0 0 0 1.5px var(--c-ink); color: var(--c-ink); font-weight: 600; }
+.app__legend { display: flex; align-items: center; gap: .6em; margin-top: 1.3em; color: var(--c-ink-2); }
+.app__legend .dot + .dot { margin-left: .8em; background: #d4d4d8; }
+
+.app__label { margin: 1.3em .4em .6em; color: var(--c-ink-2); font-weight: 600; }
+.app__todo { display: flex; align-items: center; gap: 1em; padding: 1em; border-radius: 1.8em; background: var(--c-brand-soft); }
+.app__todo b { font-size: 1.3em; } .app__todo > img { width: 1.6em; margin-left: auto; }
+.app__icon { display: grid; place-items: center; width: 3.4em; height: 3.4em; border-radius: 1.1em; background: #fff; } .app__icon img { width: 1.8em; }
+.app__workout { padding: 1.4em; border-radius: 2.2em; background: var(--c-brand); }
+.app__workout p { display: flex; gap: .5em; margin-bottom: 1em; }
+.app__workout p span { padding: .35em .9em; border-radius: 99em; background: rgb(255 255 255 / .35); font-weight: 600; }
+.app__workout p span:first-child { background: var(--c-ink); color: #fff; }
+.app__workout small { margin-top: .2em; color: var(--c-ink); }
+.app__pair { display: grid; grid-template-columns: 1fr 1fr; gap: .8em; margin-top: .8em; }
+.app__pair p { padding: 1.2em; border-radius: 1.8em; background: var(--c-muted); }
+.app__pair img { width: 1.8em; margin-bottom: .5em; } .app__pair b { font-size: 1.7em; }
+.app__pair i { display: block; height: .5em; margin-top: .6em; border-radius: 1em; background: linear-gradient(90deg, var(--c-brand) var(--v), #e4e4e7 0); }
