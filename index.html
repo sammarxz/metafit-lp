@@ -6,6 +6,15 @@
   <title>MetaFit — Você virou cobrador dos seus alunos</title>
   <meta name="description" content="A MetaFit cobra, organiza e acompanha os alunos da sua consultoria online. Teste 10 dias grátis, sem cartão.">
   <meta name="theme-color" content="#ffffff">
+  <script>
+    (function (root) {
+      root.classList.add('has-js', 'is-hero-pending');
+      if (matchMedia('(prefers-reduced-motion: reduce)').matches) root.classList.remove('is-hero-pending');
+      else if (!location.hash) root.classList.add('is-intro');
+      // Se os scripts não carregarem, a página aparece mesmo assim
+      setTimeout(function () { if (!window.MF || !MF.ctx) root.classList.remove('has-js', 'is-intro', 'is-hero-pending'); }, 5000);
+    })(document.documentElement);
+  </script>
   <link rel="preload" href="assets/fonts/sofia-sans-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/sofia-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 
@@ -37,6 +46,7 @@
   <link rel="stylesheet" href="css/modules/footer.css">
   <link rel="stylesheet" href="css/modules/modal.css">
   <link rel="stylesheet" href="css/state/state.css">
+  <link rel="stylesheet" href="css/state/motion.css">
 </head>
 <body>
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
@@ -453,7 +463,10 @@
   <script src="js/core/viewport.js" defer></script>
   <script src="js/core/split-text.js" defer></script>
   <script src="js/core/rolling-number.js" defer></script>
+  <script src="js/modules/hero.js" defer></script>
+  <script src="js/modules/scrub.js" defer></script>
   <script src="js/modules/header.js" defer></script>
+  <script src="js/modules/reveal.js" defer></script>
   <script src="js/modules/calculator.js" defer></script>
   <script src="js/modules/carousel.js" defer></script>
   <script src="js/modules/whatsapp-chat.js" defer></script>

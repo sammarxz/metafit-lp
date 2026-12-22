@@ -1,0 +1,70 @@
+/* ==========================================================================
+   Movimento — entradas do hero, reveals e animações ligadas à rolagem.
+   Tudo aqui só vale com JS e quando o visitante não pediu menos movimento;
+   sem isso, a página aparece pronta e parada.
+   ========================================================================== */
+@keyframes in-up    { from { opacity: 0; transform: translateY(var(--y, 32px)); } }
+@keyframes in-card  { from { opacity: 0; transform: translateY(72px) scale(.965); } }
+@keyframes in-track { from { opacity: 0; transform: translateX(16vw); } }
+@keyframes in-row   { from { opacity: 0; transform: translateY(18px); } }
+@keyframes in-pop   { from { opacity: 0; transform: scale(.7); } }
+@keyframes in-word  { from { transform: translateY(118%) rotate(5deg); } }
+@keyframes grow-x   { from { transform: scaleX(0); } }
+@keyframes grow-y   { from { transform: scaleY(.12); } }
+@keyframes in-phone { from { transform: translateY(150px); } }
+
+/* Máscara de cada palavra dos títulos */
+.word:has(> .word__in) { display: inline-block; clip-path: inset(-.12em -.12em -.17em); }
+.word__in { display: inline-block; transform-origin: 0 100%; }
+
+@media (prefers-reduced-motion: no-preference) {
+  /* ---------- Hero (começa quando a intro abre) ---------- */
+  .is-hero-pending :is(.hero__text > :not(.hero__title), .hero__title .word__in, .hero__frame, .float, .hero__widget, .hero__glow, .header__nav, .header__bar > .button, .header__toggle) { visibility: hidden; }
+  .has-js:not(.is-hero-pending) .hero__title .word__in { animation: in-word 1.15s var(--e-out) calc(var(--i) * 65ms) backwards; }
+  .has-js:not(.is-hero-pending) .hero__text > :not(.hero__title) { animation: in-up .95s var(--e-out) calc(.25s + var(--n, 0) * 80ms) backwards; }
+  .hero__text > :nth-child(3) { --n: 1; } .hero__text > :nth-child(4) { --n: 2; } .hero__text > :nth-child(5) { --n: 3; } .hero__text > :nth-child(6) { --n: 4; }
+  .has-js:not(.is-hero-pending) .hero__frame { animation: open-frame 1.35s var(--e-in-out) backwards; }
+  .has-js:not(.is-hero-pending) .hero__photo { animation: settle-photo 1.9s var(--e-out) backwards; }
+  .has-js:not(.is-hero-pending) :is(.float, .hero__widget) { animation: in-pop .8s var(--e-spring) .8s backwards; }
+  .has-js:not(.is-hero-pending) .float--b { animation-delay: .92s; }
+  .has-js:not(.is-hero-pending) .hero__widget { animation-delay: .62s; }
+  .has-js:not(.is-hero-pending) .bars i { transform-origin: 50% 100%; animation: grow-y .9s var(--e-out) calc(.95s + var(--n, 0) * 70ms) backwards; }
+  .bars i:nth-child(2) { --n: 1; } .bars i:nth-child(3) { --n: 2; } .bars i:nth-child(4) { --n: 3; } .bars i:nth-child(5) { --n: 4; } .bars i:nth-child(6) { --n: 6; } .bars i:nth-child(7) { --n: 5; } /* a laranja sobe por último */
+  .has-js:not(.is-hero-pending) .hero__glow { animation: fade 1.8s ease backwards; }
+  .has-js:not(.is-hero-pending) :is(.header__bar > .button, .header__toggle) { animation: fade .8s ease .3s backwards; }
+  @media (min-width: 861px) { .has-js:not(.is-hero-pending) .header__nav { animation: fade .8s ease .2s backwards; } }
+  @keyframes fade { from { opacity: 0; } }
+  @keyframes open-frame { from { clip-path: inset(100% 0 0 0 round 40px); } to { clip-path: inset(0 0 0 0 round 40px); } }
+  @keyframes settle-photo { from { transform: scale(1.35); } }
+
+  /* ---------- Reveal: escondido até chegar na tela ---------- */
+  .has-js [data-reveal]:not(.is-in, [data-reveal="head"]) { opacity: 0; }
+  .has-js [data-reveal].is-in { animation: in-up 1s var(--e-out) var(--reveal-delay, 0s) backwards; }
+  .has-js [data-reveal="card"].is-in { animation-name: in-card; animation-duration: 1.2s; }
+  .has-js [data-reveal="track"].is-in { animation-name: in-track; animation-duration: 1.4s; }
+
+  /* Cabeçalho de seção: selo, título por palavras e apoio, em sequência */
+  .has-js [data-reveal="head"].is-in { animation: none; }
+  .has-js [data-reveal="head"]:not(.is-in) :is(.word__in, .pill, .lead, .proof__trust, .faq__lead, .faq__more, .button, .cta__text > p, .cta__text > small) { visibility: hidden; }
+  .has-js [data-reveal="head"].is-in .word__in { animation: in-word 1.1s var(--e-out) calc(.08s + var(--i) * 45ms) backwards; }
+  .has-js [data-reveal="head"].is-in :is(.pill, .lead, .proof__trust, .faq__lead, .faq__more, .button, .cta__text > p, .cta__text > small) { animation: in-up .95s var(--e-out) .3s backwards; --y: 22px; }
+  .has-js [data-reveal="head"].is-in .pill { animation: in-pop .7s var(--e-spring) backwards; }
+  .has-js [data-reveal="head"].is-in :is(.faq__more, .button) { animation-delay: .42s; }
+  .has-js [data-reveal="head"].is-in small { animation-delay: .52s; }
+
+  /* ---------- Telas do produto: as linhas chegam uma a uma ---------- */
+  .has-js [data-reveal].is-in :is(.row, .options li) { animation: in-row .8s var(--e-out) calc(var(--reveal-delay, 0s) + .3s + var(--n, 0) * 90ms) backwards; }
+  :is(.row, .options li):nth-child(2) { --n: 1; } :is(.row, .options li):nth-child(3) { --n: 2; } :is(.row, .options li):nth-child(4) { --n: 3; } :is(.row, .options li):nth-child(5) { --n: 4; }
+  .has-js [data-reveal].is-in .feature__float { animation: in-pop .7s var(--e-spring) calc(var(--reveal-delay, 0s) + .75s) backwards; }
+  .has-js [data-reveal].is-in .progress i { transform-origin: 0 50%; animation: grow-x 1.3s var(--e-in-out) calc(var(--reveal-delay, 0s) + .35s) backwards; }
+  .has-js [data-reveal].is-in .wa__phone { animation: in-phone 1.4s var(--e-out) backwards; }
+
+  /* ---------- Ligado à rolagem (--p e --o vêm de js/modules/scrub.js) ---------- */
+  .has-js .week__manifesto .word { opacity: calc(.13 + var(--o, 0) * .87); }
+  .has-js .week__manifesto .thumb { opacity: var(--o, 0); transform: scale(calc(.4 + var(--o, 0) * .6)) rotate(calc((1 - var(--o, 0)) * -14deg)); }
+  .has-js .mini-phone { transform: translateY(calc((1 - var(--p, 0)) * 130px)); }
+  .has-js .cta__leo img { transform: translateY(calc((1 - var(--p, 0)) * 24%)); }
+  .has-js .cta__raio { transform: translate(calc((1 - var(--p, 0)) * 90px), calc((1 - var(--p, 0)) * -120px)); opacity: var(--p, 0); }
+  .has-js .footer__word .char { display: inline-block; text-indent: 0; transform: translateY(calc((1 - var(--p, 0)) * (45% + var(--i) * 13%))); }
+}
+@media print { [data-reveal] { opacity: 1 !important; } }
